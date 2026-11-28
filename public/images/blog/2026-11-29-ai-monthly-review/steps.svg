@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 914" width="720" role="img" aria-label="AIと振り返る4ステップ：1 数字を1枚のシートに写す（先月の数字も並べて書く）、2 出来事メモを添える（個人が分かる情報は消す）、3 AIに変化と問いを出してもらう（推測で決めつけないと頼む）、4 次の1手を1つ決める（来月、まず結果から確かめる）" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif"><rect width="720" height="914" rx="32" fill="#f7f4ec"/>
+<text x="360" y="76" text-anchor="middle" font-size="40" font-weight="800" fill="#272923">AIと振り返る4ステップ</text>
+<rect x="40" y="120" width="640" height="156" rx="22" fill="#fffdf7" stroke="#386377" stroke-width="4"/><text x="64" y="170" font-size="29" font-weight="800" fill="#386377">STEP 1</text><text x="64" y="216" font-size="31" font-weight="800" fill="#272923">数字を1枚のシートに写す</text><text x="64" y="258" font-size="29" fill="#64665d">先月の数字も並べて書く</text>
+<path d="M346 282 l14 20 l14 -20 z" fill="#cecec0"/>
+<rect x="40" y="306" width="640" height="156" rx="22" fill="#fffdf7" stroke="#386377" stroke-width="4"/><text x="64" y="356" font-size="29" font-weight="800" fill="#386377">STEP 2</text><text x="64" y="402" font-size="31" font-weight="800" fill="#272923">出来事メモを添える</text><text x="64" y="444" font-size="29" fill="#64665d">個人が分かる情報は消す</text>
+<path d="M346 468 l14 20 l14 -20 z" fill="#cecec0"/>
+<rect x="40" y="492" width="640" height="156" rx="22" fill="#fffdf7" stroke="#386377" stroke-width="4"/><text x="64" y="542" font-size="29" font-weight="800" fill="#386377">STEP 3</text><text x="64" y="588" font-size="31" font-weight="800" fill="#272923">AIに変化と問いを出してもらう</text><text x="64" y="630" font-size="29" fill="#64665d">推測で決めつけないと頼む</text>
+<path d="M346 654 l14 20 l14 -20 z" fill="#cecec0"/>
+<rect x="40" y="678" width="640" height="156" rx="22" fill="#fffdf7" stroke="#dd7c43" stroke-width="4"/><text x="64" y="728" font-size="29" font-weight="800" fill="#dd7c43">STEP 4</text><text x="64" y="774" font-size="31" font-weight="800" fill="#272923">次の1手を1つ決める</text><text x="64" y="816" font-size="29" fill="#64665d">来月、まず結果から確かめる</text>
+</svg>

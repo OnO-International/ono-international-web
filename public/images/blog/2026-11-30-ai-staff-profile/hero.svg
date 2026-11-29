@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="質問シートの答えがAIのきらめきを通って、ホームページの画面に並ぶ3人分のスタッフ紹介カードになるイラスト">
+  <rect width="1200" height="630" fill="#f7f4ec"/>
+  <circle cx="1080" cy="80" r="180" fill="#ece8db"/>
+  <circle cx="110" cy="570" r="150" fill="#ece8db"/>
+  <path d="M0 480 C 260 430, 430 530, 720 480 S 1060 440, 1200 490 L1200 630 L0 630 Z" fill="#386377" opacity="0.08"/>
+  <!-- clipboard question sheet -->
+  <rect x="110" y="140" width="250" height="340" rx="24" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+  <rect x="185" y="118" width="100" height="44" rx="14" fill="#386377"/>
+  <g fill="#dd7c43">
+    <circle cx="150" cy="220" r="12"/><circle cx="150" cy="282" r="12"/><circle cx="150" cy="344" r="12"/><circle cx="150" cy="406" r="12"/>
+  </g>
+  <g fill="#cecec0">
+    <rect x="176" y="212" width="150" height="16" rx="8"/><rect x="176" y="274" width="128" height="16" rx="8"/>
+    <rect x="176" y="336" width="146" height="16" rx="8"/><rect x="176" y="398" width="112" height="16" rx="8"/>
+  </g>
+  <!-- arrow to AI -->
+  <path d="M390 310 C 420 300, 440 300, 462 310" fill="none" stroke="#386377" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 14"/>
+  <!-- AI sparkle -->
+  <circle cx="520" cy="315" r="50" fill="#386377"/>
+  <path d="M520 285 l9 21 l21 9 l-21 9 l-9 21 l-9 -21 l-21 -9 l21 -9 z" fill="#fffdf7"/>
+  <path d="M548 268 l4 8 l8 4 l-8 4 l-4 8 l-4 -8 l-8 -4 l8 -4 z" fill="#dd7c43"/>
+  <path d="M580 315 C 600 300, 620 300, 642 312" fill="none" stroke="#386377" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 14"/>
+  <path d="M630 296 L 648 314 L 624 322" fill="none" stroke="#386377" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- browser window -->
+  <rect x="670" y="120" width="450" height="380" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+  <path d="M670 146 a26 26 0 0 1 26 -26 h398 a26 26 0 0 1 26 26 v26 h-450 z" fill="#ece8db"/>
+  <circle cx="700" cy="146" r="7" fill="#dd7c43"/><circle cx="724" cy="146" r="7" fill="#cecec0"/><circle cx="748" cy="146" r="7" fill="#cecec0"/>
+  <!-- 3 staff cards -->
+  <g>
+    <rect x="694" y="196" width="128" height="276" rx="18" fill="#f7f4ec" stroke="#cecec0" stroke-width="2"/>
+    <circle cx="758" cy="250" r="30" fill="#386377"/>
+    <path d="M714 330 a44 40 0 0 1 88 0 z" fill="#386377"/>
+    <rect x="714" y="350" width="88" height="12" rx="6" fill="#272923" opacity="0.7"/>
+    <rect x="714" y="376" width="88" height="10" rx="5" fill="#cecec0"/>
+    <rect x="714" y="396" width="70" height="10" rx="5" fill="#cecec0"/>
+    <rect x="714" y="424" width="56" height="24" rx="12" fill="#dd7c43" opacity="0.85"/>
+  </g>
+  <g>
+    <rect x="831" y="196" width="128" height="276" rx="18" fill="#f7f4ec" stroke="#cecec0" stroke-width="2"/>
+    <circle cx="895" cy="250" r="30" fill="#dd7c43"/>
+    <path d="M851 330 a44 40 0 0 1 88 0 z" fill="#dd7c43"/>
+    <rect x="851" y="350" width="88" height="12" rx="6" fill="#272923" opacity="0.7"/>
+    <rect x="851" y="376" width="88" height="10" rx="5" fill="#cecec0"/>
+    <rect x="851" y="396" width="64" height="10" rx="5" fill="#cecec0"/>
+    <rect x="851" y="424" width="56" height="24" rx="12" fill="#386377" opacity="0.85"/>
+  </g>
+  <g>
+    <rect x="968" y="196" width="128" height="276" rx="18" fill="#f7f4ec" stroke="#cecec0" stroke-width="2"/>
+    <circle cx="1032" cy="250" r="30" fill="#64665d"/>
+    <path d="M988 330 a44 40 0 0 1 88 0 z" fill="#64665d"/>
+    <rect x="988" y="350" width="88" height="12" rx="6" fill="#272923" opacity="0.7"/>
+    <rect x="988" y="376" width="88" height="10" rx="5" fill="#cecec0"/>
+    <rect x="988" y="396" width="76" height="10" rx="5" fill="#cecec0"/>
+    <rect x="988" y="424" width="56" height="24" rx="12" fill="#dd7c43" opacity="0.85"/>
+  </g>
+  <!-- human OK badge -->
+  <circle cx="1110" cy="500" r="40" fill="#dd7c43"/>
+  <path d="M1092 500 l12 12 l22 -24" fill="none" stroke="#fffdf7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

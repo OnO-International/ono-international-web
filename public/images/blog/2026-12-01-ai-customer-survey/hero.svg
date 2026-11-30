@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="アンケート用紙とQRコードのカード、スマートフォンの回答画面が、AIのきらめきを通って整理されたグラフのカードにまとまる様子">
+  <rect width="1200" height="630" fill="#f7f4ec"/>
+  <circle cx="1080" cy="80" r="190" fill="#ece8db"/>
+  <circle cx="110" cy="570" r="160" fill="#ece8db"/>
+  <path d="M0 490 C 260 440, 430 540, 700 490 S 1050 450, 1200 500 L1200 630 L0 630 Z" fill="#386377" opacity="0.08"/>
+
+  <!-- survey paper -->
+  <g transform="rotate(-6 250 320)">
+    <rect x="110" y="110" width="280" height="390" rx="22" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+    <rect x="150" y="146" width="170" height="18" rx="9" fill="#386377" opacity="0.35"/>
+    <!-- question rows: circle choices -->
+    <rect x="150" y="196" width="200" height="12" rx="6" fill="#cecec0"/>
+    <circle cx="164" cy="234" r="12" fill="none" stroke="#386377" stroke-width="4"/>
+    <circle cx="210" cy="234" r="12" fill="#dd7c43"/>
+    <circle cx="256" cy="234" r="12" fill="none" stroke="#386377" stroke-width="4"/>
+    <circle cx="302" cy="234" r="12" fill="none" stroke="#386377" stroke-width="4"/>
+    <rect x="150" y="276" width="180" height="12" rx="6" fill="#cecec0"/>
+    <!-- stars -->
+    <g fill="#dd7c43">
+      <path id="st" d="M0 -14 L4 -4 L15 -4 L6 3 L9 14 L0 7 L-9 14 L-6 3 L-15 -4 L-4 -4 Z" transform="translate(166 318)"/>
+      <use href="#st" x="40"/><use href="#st" x="80"/><use href="#st" x="120"/>
+      <path d="M0 -14 L4 -4 L15 -4 L6 3 L9 14 L0 7 L-9 14 L-6 3 L-15 -4 L-4 -4 Z" transform="translate(326 318)" fill="#cecec0"/>
+    </g>
+    <rect x="150" y="358" width="200" height="12" rx="6" fill="#cecec0"/>
+    <rect x="150" y="386" width="200" height="74" rx="12" fill="#ece8db"/>
+    <path d="M168 428 q20 -18 40 0 t40 0" fill="none" stroke="#64665d" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- pen -->
+  <g transform="rotate(35 400 470)">
+    <rect x="380" y="380" width="26" height="140" rx="8" fill="#386377"/>
+    <path d="M380 520 L393 548 L406 520 Z" fill="#272923"/>
+    <rect x="380" y="380" width="26" height="22" rx="6" fill="#dd7c43"/>
+  </g>
+
+  <!-- QR stand card -->
+  <rect x="300" y="420" width="150" height="150" rx="18" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+  <g fill="#272923">
+    <rect x="322" y="442" width="36" height="36" rx="4"/><rect x="392" y="442" width="36" height="36" rx="4"/><rect x="322" y="512" width="36" height="36" rx="4"/>
+  </g>
+  <g fill="#fffdf7">
+    <rect x="330" y="450" width="20" height="20" rx="2"/><rect x="400" y="450" width="20" height="20" rx="2"/><rect x="330" y="520" width="20" height="20" rx="2"/>
+  </g>
+  <g fill="#272923">
+    <rect x="335" y="455" width="10" height="10"/><rect x="405" y="455" width="10" height="10"/><rect x="335" y="525" width="10" height="10"/>
+    <rect x="372" y="492" width="12" height="12"/><rect x="392" y="512" width="12" height="12"/><rect x="414" y="530" width="14" height="14"/><rect x="372" y="530" width="12" height="12"/><rect x="414" y="494" width="12" height="12"/>
+  </g>
+
+  <!-- phone -->
+  <rect x="470" y="180" width="170" height="300" rx="28" fill="#272923"/>
+  <rect x="482" y="198" width="146" height="264" rx="18" fill="#fffdf7"/>
+  <rect x="530" y="206" width="50" height="8" rx="4" fill="#cecec0"/>
+  <rect x="498" y="236" width="110" height="12" rx="6" fill="#386377" opacity="0.35"/>
+  <rect x="498" y="268" width="114" height="34" rx="10" fill="#ece8db"/>
+  <rect x="498" y="312" width="114" height="34" rx="10" fill="#386377"/>
+  <path d="M512 329 l8 8 l14 -16" fill="none" stroke="#fffdf7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="498" y="356" width="114" height="34" rx="10" fill="#ece8db"/>
+  <rect x="520" y="410" width="70" height="30" rx="15" fill="#dd7c43"/>
+
+  <!-- dotted flow arrow -->
+  <path d="M660 330 C 700 290, 740 290, 772 316" fill="none" stroke="#386377" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 16"/>
+  <!-- AI sparkle -->
+  <circle cx="810" cy="320" r="40" fill="#386377"/>
+  <path d="M810 294 l7 17 l17 7 l-17 7 l-7 17 l-7 -17 l-17 -7 l17 -7 z" fill="#fffdf7"/>
+  <path d="M850 320 C 870 320, 880 320, 896 320" fill="none" stroke="#386377" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 16"/>
+  <path d="M884 306 L 902 320 L 884 334" fill="none" stroke="#386377" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- result card with bars -->
+  <rect x="916" y="160" width="230" height="320" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+  <rect x="944" y="192" width="120" height="16" rx="8" fill="#386377" opacity="0.3"/>
+  <rect x="944" y="236" width="170" height="26" rx="8" fill="#386377"/>
+  <rect x="944" y="276" width="130" height="26" rx="8" fill="#386377" opacity="0.7"/>
+  <rect x="944" y="316" width="96" height="26" rx="8" fill="#386377" opacity="0.45"/>
+  <rect x="944" y="356" width="60" height="26" rx="8" fill="#386377" opacity="0.25"/>
+  <rect x="944" y="404" width="174" height="48" rx="14" fill="#dd7c43" opacity="0.18"/>
+  <circle cx="972" cy="428" r="12" fill="#dd7c43"/>
+  <rect x="994" y="422" width="100" height="12" rx="6" fill="#dd7c43" opacity="0.6"/>
+</svg>

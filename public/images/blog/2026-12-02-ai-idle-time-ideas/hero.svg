@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="午後3時を指す時計と空席の多いテーブル、一部の時間帯が強調されたカレンダーに、AIのきらめきから生まれたカップとお知らせのカードが届く様子">
+  <rect width="1200" height="630" fill="#f7f4ec"/>
+  <circle cx="1090" cy="90" r="190" fill="#ece8db"/>
+  <circle cx="100" cy="580" r="160" fill="#ece8db"/>
+  <path d="M0 500 C 260 450, 430 550, 700 500 S 1050 460, 1200 510 L1200 630 L0 630 Z" fill="#386377" opacity="0.08"/>
+
+  <!-- clock -->
+  <circle cx="230" cy="190" r="110" fill="#fffdf7" stroke="#386377" stroke-width="10"/>
+  <g fill="#cecec0">
+    <rect x="226" y="92" width="8" height="22" rx="4"/><rect x="226" y="266" width="8" height="22" rx="4"/>
+    <rect x="132" y="186" width="22" height="8" rx="4"/><rect x="306" y="186" width="22" height="8" rx="4"/>
+  </g>
+  <path d="M230 190 L230 118" stroke="#272923" stroke-width="10" stroke-linecap="round"/>
+  <path d="M230 190 L290 190" stroke="#dd7c43" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="230" cy="190" r="12" fill="#272923"/>
+
+  <!-- table with empty chairs -->
+  <rect x="150" y="430" width="300" height="22" rx="11" fill="#386377"/>
+  <rect x="290" y="452" width="20" height="90" fill="#386377"/>
+  <rect x="240" y="536" width="120" height="14" rx="7" fill="#386377"/>
+  <g fill="none" stroke="#cecec0" stroke-width="12" stroke-linecap="round">
+    <path d="M100 340 L100 548 M100 450 L160 450 M160 450 L160 548"/>
+    <path d="M500 340 L500 548 M500 450 L440 450 M440 450 L440 548"/>
+  </g>
+  <!-- cup on table -->
+  <rect x="268" y="388" width="50" height="42" rx="10" fill="#fffdf7" stroke="#272923" stroke-width="5"/>
+  <path d="M318 398 q22 0 22 14 t-22 14" fill="none" stroke="#272923" stroke-width="5"/>
+  <path d="M280 372 q8 -12 0 -24 M302 372 q8 -12 0 -24" fill="none" stroke="#cecec0" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- calendar / timetable card -->
+  <rect x="610" y="120" width="380" height="330" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="4"/>
+  <rect x="610" y="120" width="380" height="64" rx="26" fill="#386377"/>
+  <rect x="610" y="160" width="380" height="24" fill="#386377"/>
+  <g fill="#ece8db">
+    <rect x="640" y="210" width="70" height="46" rx="10"/><rect x="726" y="210" width="70" height="46" rx="10"/><rect x="812" y="210" width="70" height="46" rx="10"/><rect x="898" y="210" width="70" height="46" rx="10"/>
+    <rect x="640" y="272" width="70" height="46" rx="10"/><rect x="726" y="272" width="70" height="46" rx="10"/><rect x="898" y="272" width="70" height="46" rx="10"/>
+    <rect x="640" y="334" width="70" height="46" rx="10"/><rect x="726" y="334" width="70" height="46" rx="10"/><rect x="898" y="334" width="70" height="46" rx="10"/>
+    <rect x="640" y="396" width="70" height="30" rx="10"/><rect x="726" y="396" width="70" height="30" rx="10"/><rect x="812" y="396" width="70" height="30" rx="10"/><rect x="898" y="396" width="70" height="30" rx="10"/>
+  </g>
+  <rect x="806" y="266" width="82" height="120" rx="14" fill="#dd7c43" opacity="0.2" stroke="#dd7c43" stroke-width="5"/>
+  <circle cx="847" cy="296" r="14" fill="none" stroke="#dd7c43" stroke-width="5"/>
+  <circle cx="847" cy="358" r="14" fill="none" stroke="#dd7c43" stroke-width="5"/>
+
+  <!-- sparkle (AI) -->
+  <g fill="#dd7c43">
+    <path d="M1060 250 L1072 286 L1108 298 L1072 310 L1060 346 L1048 310 L1012 298 L1048 286 Z"/>
+    <path d="M1120 190 L1126 206 L1142 212 L1126 218 L1120 234 L1114 218 L1098 212 L1114 206 Z"/>
+  </g>
+  <path d="M1040 360 C 1000 430, 880 470, 760 500" fill="none" stroke="#386377" stroke-width="5" stroke-dasharray="4 14" stroke-linecap="round"/>
+
+  <!-- notice card -->
+  <g transform="rotate(-5 700 530)">
+    <rect x="600" y="470" width="220" height="120" rx="18" fill="#fffdf7" stroke="#cecec0" stroke-width="4"/>
+    <rect x="626" y="496" width="120" height="16" rx="8" fill="#dd7c43"/>
+    <rect x="626" y="526" width="168" height="12" rx="6" fill="#cecec0"/>
+    <rect x="626" y="552" width="140" height="12" rx="6" fill="#cecec0"/>
+  </g>
+  <!-- small cup + sweets plate -->
+  <ellipse cx="960" cy="560" rx="90" ry="20" fill="#ece8db"/>
+  <rect x="890" y="500" width="64" height="56" rx="12" fill="#386377"/>
+  <path d="M954 512 q26 0 26 16 t-26 16" fill="none" stroke="#386377" stroke-width="7"/>
+  <circle cx="1010" cy="545" r="20" fill="#dd7c43"/>
+  <circle cx="1040" cy="550" r="16" fill="#dd7c43" opacity="0.7"/>
+  <path d="M906 486 q8 -12 0 -24 M930 486 q8 -12 0 -24" fill="none" stroke="#cecec0" stroke-width="5" stroke-linecap="round"/>
+</svg>

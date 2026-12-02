@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1000" role="img" aria-label="頼み方の比較：よくある例「接客の練習をしたいです」は一般論の会話になりやすい。おすすめ例は、場面（満席時に2名で来店）、性格（急いでいて時間を知りたい）、ルール（時間は約束しない）を伝え、1回1〜2文で返事を待ってもらう。自分のお店に近い練習になる" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="720" height="1000" rx="32" fill="#f7f4ec"/>
+<text x="360" y="76" text-anchor="middle" font-size="40" font-weight="800" fill="#272923">AIへの頼み方を比べる</text>
+<rect x="40" y="110" width="640" height="270" rx="26" fill="#ece8db" stroke="#cecec0" stroke-width="3"/>
+<rect x="70" y="136" width="190" height="52" rx="26" fill="#64665d"/><text x="165" y="173" text-anchor="middle" font-size="29" font-weight="700" fill="#fffdf7">よくある例</text>
+<rect x="70" y="210" width="580" height="80" rx="16" fill="#fffdf7"/><text x="360" y="263" text-anchor="middle" font-size="35" font-weight="800" fill="#272923">接客の練習をしたいです</text>
+<text x="80" y="338" font-size="29" fill="#64665d">× 一般論の会話になりやすい</text>
+<path d="M360 398 v30 m-16 -14 l16 16 l16 -16" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="446" width="640" height="424" rx="26" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+<rect x="70" y="472" width="190" height="52" rx="26" fill="#386377"/><text x="165" y="509" text-anchor="middle" font-size="29" font-weight="700" fill="#fffdf7">おすすめ例</text>
+<rect x="70" y="546" width="580" height="250" rx="16" fill="#f7f4ec" stroke="#cecec0" stroke-width="2"/>
+<text x="96" y="598" font-size="29" fill="#272923"><tspan font-weight="800" fill="#386377">場面</tspan>：満席時に2名で来店</text>
+<text x="96" y="646" font-size="29" fill="#272923"><tspan font-weight="800" fill="#386377">性格</tspan>：急いでいて時間を知りたい</text>
+<text x="96" y="694" font-size="29" fill="#272923"><tspan font-weight="800" fill="#386377">ルール</tspan>：時間は約束しない</text>
+<text x="96" y="760" font-size="29" fill="#272923">＋ 1回1〜2文で、返事を待って</text>
+<text x="80" y="846" font-size="29" font-weight="700" fill="#386377">○ 自分のお店に近い練習になる</text>
+<rect x="40" y="894" width="640" height="80" rx="24" fill="#dd7c43"/><text x="360" y="946" text-anchor="middle" font-size="32" font-weight="800" fill="#fffdf7">場面・性格・ルールの3点セット</text>
+</svg>

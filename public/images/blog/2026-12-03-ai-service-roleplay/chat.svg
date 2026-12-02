@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1150" role="img" aria-label="ロールプレイのやりとり例：お客様役のAI「2人なんですけど、どれくらい待ちますか？1時には出たいんです」、店員「申し訳ありません、ただいま満席で、15分ほどお待ちいただく見込みです」。振り返り：よかった点は待ち時間の目安を伝えたこと、惜しい点は急ぎの事情への一言がないこと。言いかえ例「お急ぎでしたら、すぐお出しできるメニューもご案内できます」" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="720" height="1150" rx="32" fill="#f7f4ec"/>
+<text x="360" y="76" text-anchor="middle" font-size="40" font-weight="800" fill="#272923">やりとりの例（満席時）</text>
+<circle cx="76" cy="150" r="30" fill="#dd7c43"/><path d="M76 132 l5 11 l11 5 l-11 5 l-5 11 l-5 -11 l-11 -5 l11 -5 z" fill="#fffdf7"/>
+<text x="122" y="161" font-size="29" font-weight="700" fill="#64665d">お客様役（AI）</text>
+<rect x="40" y="196" width="520" height="170" rx="26" fill="#ece8db"/><path d="M72 196 l0 -22 l30 22 z" fill="#ece8db"/>
+<text x="70" y="248" font-size="31" fill="#272923">2人なんですけど、</text><text x="70" y="294" font-size="31" fill="#272923">どれくらい待ちますか？</text><text x="70" y="340" font-size="31" fill="#272923">1時には出たいんです</text>
+<circle cx="644" cy="420" r="30" fill="#386377"/><circle cx="644" cy="412" r="10" fill="#fffdf7"/><path d="M626 438 a18 14 0 0 1 36 0 z" fill="#fffdf7"/>
+<text x="598" y="431" text-anchor="end" font-size="29" font-weight="700" fill="#64665d">店員（スタッフ）</text>
+<rect x="160" y="466" width="520" height="216" rx="26" fill="#386377"/><path d="M648 466 l0 -22 l-30 22 z" fill="#386377"/>
+<text x="190" y="518" font-size="31" fill="#fffdf7">申し訳ありません、</text><text x="190" y="564" font-size="31" fill="#fffdf7">ただいま満席で、</text><text x="190" y="610" font-size="31" fill="#fffdf7">15分ほどお待ちいただく</text><text x="190" y="656" font-size="31" fill="#fffdf7">見込みです</text>
+<path d="M360 706 v30 m-16 -14 l16 16 l16 -16" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="756" width="640" height="364" rx="26" fill="#fffdf7" stroke="#dd7c43" stroke-width="4"/>
+<rect x="70" y="782" width="170" height="52" rx="26" fill="#dd7c43"/><text x="155" y="819" text-anchor="middle" font-size="29" font-weight="700" fill="#fffdf7">振り返り</text>
+<text x="76" y="884" font-size="29" font-weight="700" fill="#386377">○ 待ち時間の目安を伝えた</text>
+<text x="76" y="930" font-size="29" font-weight="700" fill="#64665d">△ 急ぎの事情への一言がない</text>
+<line x1="70" y1="956" x2="650" y2="956" stroke="#ece8db" stroke-width="3"/>
+<text x="76" y="1000" font-size="29" fill="#64665d">言いかえ例：</text>
+<text x="76" y="1044" font-size="29" font-weight="700" fill="#272923">「お急ぎでしたら、すぐお出し</text>
+<text x="76" y="1088" font-size="29" font-weight="700" fill="#272923">できるメニューもご案内できます」</text>
+</svg>

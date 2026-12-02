@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 772" role="img" aria-label="練習前のチェックリスト：実在のお客様情報を入れない、お店のルールを先に書き出した、アレルギー・料金は資料で確認、AIの評価は参考にとどめる、1回10分、直すのは1か所、本番は先輩が見て声をかける" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="720" height="772" rx="32" fill="#f7f4ec"/>
+<text x="360" y="76" text-anchor="middle" font-size="40" font-weight="800" fill="#272923">練習前のチェック</text>
+<rect x="40" y="110" width="640" height="622" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<rect x="76" y="156" width="44" height="44" rx="10" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M86 178 l10 10 l18 -22" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="146" y="190" font-size="32" fill="#272923">実在のお客様情報を入れない</text>
+<line x1="70" y1="226" x2="650" y2="226" stroke="#ece8db" stroke-width="3"/>
+<rect x="76" y="252" width="44" height="44" rx="10" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M86 274 l10 10 l18 -22" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="146" y="286" font-size="32" fill="#272923">お店のルールを先に書き出した</text>
+<line x1="70" y1="322" x2="650" y2="322" stroke="#ece8db" stroke-width="3"/>
+<rect x="76" y="348" width="44" height="44" rx="10" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M86 370 l10 10 l18 -22" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="146" y="382" font-size="32" fill="#272923">アレルギー・料金は資料で確認</text>
+<line x1="70" y1="418" x2="650" y2="418" stroke="#ece8db" stroke-width="3"/>
+<rect x="76" y="444" width="44" height="44" rx="10" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M86 466 l10 10 l18 -22" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="146" y="478" font-size="32" fill="#272923">AIの評価は参考にとどめる</text>
+<line x1="70" y1="514" x2="650" y2="514" stroke="#ece8db" stroke-width="3"/>
+<rect x="76" y="540" width="44" height="44" rx="10" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M86 562 l10 10 l18 -22" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="146" y="574" font-size="32" fill="#272923">1回10分、直すのは1か所</text>
+<line x1="70" y1="610" x2="650" y2="610" stroke="#ece8db" stroke-width="3"/>
+<rect x="76" y="636" width="44" height="44" rx="10" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M86 658 l10 10 l18 -22" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="146" y="670" font-size="32" fill="#272923">本番は先輩が見て声をかける</text>
+</svg>

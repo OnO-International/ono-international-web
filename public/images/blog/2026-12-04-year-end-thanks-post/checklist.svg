@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1000" role="img" aria-label="投稿前のチェックリスト：お客様の顔や後ろ姿、スタッフ本人の了承、伝票や予約表などの書類、今はないメニューの書き方、写真の位置情報、文章が事実どおりか" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="720" height="1000" rx="32" fill="#f7f4ec"/>
+<text x="360" y="76" text-anchor="middle" font-size="40" font-weight="800" fill="#272923">投稿前のチェックリスト</text>
+<rect x="40" y="108" width="640" height="852" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<g>
+<rect x="72" y="162" width="56" height="56" rx="12" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+<path d="M84 190 l12 12 l22 -24" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156" y="188" font-size="33" font-weight="800" fill="#272923">お客様の顔・後ろ姿</text>
+<text x="156" y="236" font-size="29" fill="#64665d">迷ったら使わない</text>
+<line x1="72" y1="268" x2="648" y2="268" stroke="#ece8db" stroke-width="3"/>
+<rect x="72" y="298" width="56" height="56" rx="12" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+<path d="M84 326 l12 12 l22 -24" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156" y="324" font-size="33" font-weight="800" fill="#272923">スタッフ本人の了承</text>
+<text x="156" y="372" font-size="29" fill="#64665d">顔が写るなら必ず確認</text>
+<line x1="72" y1="404" x2="648" y2="404" stroke="#ece8db" stroke-width="3"/>
+<rect x="72" y="434" width="56" height="56" rx="12" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+<path d="M84 462 l12 12 l22 -24" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156" y="460" font-size="33" font-weight="800" fill="#272923">伝票・予約表などの書類</text>
+<text x="156" y="508" font-size="29" fill="#64665d">パソコンの画面も</text>
+<line x1="72" y1="540" x2="648" y2="540" stroke="#ece8db" stroke-width="3"/>
+<rect x="72" y="570" width="56" height="56" rx="12" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+<path d="M84 598 l12 12 l22 -24" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156" y="596" font-size="33" font-weight="800" fill="#272923">今はないメニュー</text>
+<text x="156" y="644" font-size="29" fill="#64665d">「春の限定でした」と書く</text>
+<line x1="72" y1="676" x2="648" y2="676" stroke="#ece8db" stroke-width="3"/>
+<rect x="72" y="706" width="56" height="56" rx="12" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+<path d="M84 734 l12 12 l22 -24" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156" y="732" font-size="33" font-weight="800" fill="#272923">写真の位置情報</text>
+<text x="156" y="780" font-size="29" fill="#64665d">投稿前に設定を確認</text>
+<line x1="72" y1="812" x2="648" y2="812" stroke="#ece8db" stroke-width="3"/>
+<rect x="72" y="842" width="56" height="56" rx="12" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+<path d="M84 870 l12 12 l22 -24" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156" y="868" font-size="33" font-weight="800" fill="#272923">文章が事実どおりか</text>
+<text x="156" y="916" font-size="29" fill="#64665d">AIの書き足しに注意</text>
+</g>
+</svg>

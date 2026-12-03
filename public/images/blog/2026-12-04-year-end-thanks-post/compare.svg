@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1060" role="img" aria-label="振り返り投稿の比較：よくある例「今年もたくさんのご来店ありがとうございました」は、どのお店でも言える内容になりやすい。おすすめ例は「春は桜のロールケーキ、秋は窓際の席を増やしました。今年もありがとうございました」と出来事を具体的に入れ、お店の1年が見える" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="720" height="1060" rx="32" fill="#f7f4ec"/>
+<text x="360" y="76" text-anchor="middle" font-size="40" font-weight="800" fill="#272923">お礼の文章を比べる</text>
+<rect x="40" y="110" width="640" height="320" rx="26" fill="#ece8db" stroke="#cecec0" stroke-width="3"/>
+<rect x="70" y="136" width="190" height="52" rx="26" fill="#64665d"/><text x="165" y="173" text-anchor="middle" font-size="29" font-weight="700" fill="#fffdf7">よくある例</text>
+<rect x="70" y="210" width="580" height="140" rx="16" fill="#fffdf7"/>
+<text x="360" y="266" text-anchor="middle" font-size="32" font-weight="700" fill="#272923">今年もたくさんのご来店、</text>
+<text x="360" y="316" text-anchor="middle" font-size="32" font-weight="700" fill="#272923">ありがとうございました</text>
+<text x="80" y="396" font-size="29" fill="#64665d">× どのお店でも言える内容に</text>
+<path d="M360 448 v30 m-16 -14 l16 16 l16 -16" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="496" width="640" height="430" rx="26" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+<rect x="70" y="522" width="190" height="52" rx="26" fill="#386377"/><text x="165" y="559" text-anchor="middle" font-size="29" font-weight="700" fill="#fffdf7">おすすめ例</text>
+<rect x="70" y="596" width="580" height="240" rx="16" fill="#f7f4ec" stroke="#cecec0" stroke-width="2"/>
+<text x="96" y="648" font-size="29" fill="#272923"><tspan font-weight="800" fill="#386377">春</tspan>は桜のロールケーキ、</text>
+<text x="96" y="698" font-size="29" fill="#272923"><tspan font-weight="800" fill="#386377">秋</tspan>は窓際の席を増やしました。</text>
+<text x="96" y="760" font-size="29" fill="#272923">今年もありがとう</text>
+<text x="96" y="806" font-size="29" fill="#272923">ございました。</text>
+<text x="80" y="890" font-size="29" font-weight="700" fill="#386377">○ お店の1年が見える</text>
+<rect x="40" y="950" width="640" height="84" rx="24" fill="#dd7c43"/><text x="360" y="1004" text-anchor="middle" font-size="32" font-weight="800" fill="#fffdf7">出来事を1〜2個入れる</text>
+</svg>

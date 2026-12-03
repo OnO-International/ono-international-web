@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="1年分の写真が並ぶスマートフォンの画面と、カレンダーとハートの形">
+  <rect width="1200" height="630" fill="#f7f4ec"/>
+  <circle cx="1080" cy="100" r="190" fill="#ece8db"/>
+  <circle cx="110" cy="560" r="150" fill="#ece8db"/>
+  <path d="M0 480 C 260 430, 430 530, 720 480 S 1060 440, 1200 490 L1200 630 L0 630 Z" fill="#386377" opacity="0.08"/>
+  <!-- phone -->
+  <rect x="140" y="60" width="320" height="520" rx="40" fill="#272923"/>
+  <rect x="156" y="82" width="288" height="476" rx="28" fill="#fffdf7"/>
+  <rect x="255" y="92" width="90" height="10" rx="5" fill="#cecec0"/>
+  <!-- photo grid 3x4 -->
+  <g>
+    <rect x="176" y="124" width="80" height="80" rx="10" fill="#386377" opacity="0.85"/>
+    <path d="M192 160 h48 a24 24 0 0 1 -48 0z" fill="#fffdf7"/><path d="M208 150 q4 -8 0 -14 M224 150 q4 -8 0 -14" fill="none" stroke="#fffdf7" stroke-width="4" stroke-linecap="round"/>
+    <rect x="260" y="124" width="80" height="80" rx="10" fill="#dd7c43" opacity="0.85"/>
+    <path d="M300 140 l22 26 h-44 z" fill="#fffdf7"/><rect x="284" y="166" width="32" height="24" fill="#fffdf7"/>
+    <rect x="344" y="124" width="80" height="80" rx="10" fill="#ece8db"/>
+    <circle cx="384" cy="152" r="12" fill="#64665d"/><path d="M362 196 c0-22 44-22 44 0z" fill="#64665d"/>
+    <rect x="176" y="208" width="80" height="80" rx="10" fill="#ece8db"/>
+    <path d="M196 270 l18 -26 l14 16 l10 -10 l14 20 z" fill="#386377" opacity="0.7"/>
+    <rect x="260" y="208" width="80" height="80" rx="10" fill="#386377" opacity="0.55"/>
+    <circle cx="300" cy="248" r="22" fill="#fffdf7"/><circle cx="300" cy="248" r="12" fill="#dd7c43"/>
+    <rect x="344" y="208" width="80" height="80" rx="10" fill="#dd7c43" opacity="0.6"/>
+    <path d="M384 270 c-24 -16 -26 -34 -12 -38 c6 -2 10 2 12 6 c2 -4 6 -8 12 -6 c14 4 12 22 -12 38z" fill="#fffdf7"/>
+    <rect x="176" y="292" width="80" height="80" rx="10" fill="#dd7c43" opacity="0.85"/>
+    <rect x="196" y="322" width="40" height="30" rx="6" fill="#fffdf7"/><path d="M236 330 h8 v14 h-8" fill="none" stroke="#fffdf7" stroke-width="4"/>
+    <rect x="260" y="292" width="80" height="80" rx="10" fill="#ece8db"/>
+    <rect x="276" y="312" width="48" height="40" rx="4" fill="#386377" opacity="0.6"/>
+    <rect x="344" y="292" width="80" height="80" rx="10" fill="#386377" opacity="0.85"/>
+    <path d="M384 306 l6 14 l15 1 l-11 10 l4 15 l-14 -8 l-14 8 l4 -15 l-11 -10 l15 -1 z" fill="#fffdf7"/>
+    <rect x="176" y="376" width="80" height="80" rx="10" fill="#ece8db"/>
+    <circle cx="216" cy="404" r="12" fill="#dd7c43"/><path d="M194 448 c0-22 44-22 44 0z" fill="#dd7c43"/>
+    <rect x="260" y="376" width="80" height="80" rx="10" fill="#386377" opacity="0.4"/>
+    <path d="M276 440 q24 -40 48 0" fill="none" stroke="#fffdf7" stroke-width="6"/>
+    <rect x="344" y="376" width="80" height="80" rx="10" fill="#dd7c43" opacity="0.4"/>
+    <circle cx="384" cy="416" r="20" fill="#fffdf7"/>
+  </g>
+  <rect x="176" y="476" width="248" height="56" rx="28" fill="#ece8db"/>
+  <path d="M300 520 c-22 -14 -24 -30 -11 -34 c6 -2 9 2 11 5 c2 -3 5 -7 11 -5 c13 4 11 20 -11 34z" fill="#dd7c43"/>
+  <!-- dotted arrow -->
+  <path d="M500 320 C 560 260, 620 260, 676 300" fill="none" stroke="#386377" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 16"/>
+  <path d="M664 282 L 684 304 L 656 312" fill="none" stroke="#386377" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- calendar card -->
+  <rect x="710" y="150" width="380" height="330" rx="28" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+  <rect x="710" y="150" width="380" height="70" rx="28" fill="#386377"/>
+  <rect x="710" y="190" width="380" height="30" fill="#386377"/>
+  <rect x="780" y="128" width="16" height="48" rx="8" fill="#272923"/>
+  <rect x="1004" y="128" width="16" height="48" rx="8" fill="#272923"/>
+  <g fill="#ece8db">
+    <rect x="746" y="246" width="56" height="44" rx="8"/><rect x="818" y="246" width="56" height="44" rx="8"/><rect x="890" y="246" width="56" height="44" rx="8"/><rect x="962" y="246" width="56" height="44" rx="8"/>
+    <rect x="746" y="306" width="56" height="44" rx="8"/><rect x="818" y="306" width="56" height="44" rx="8"/><rect x="890" y="306" width="56" height="44" rx="8"/><rect x="962" y="306" width="56" height="44" rx="8"/>
+    <rect x="746" y="366" width="56" height="44" rx="8"/><rect x="818" y="366" width="56" height="44" rx="8"/><rect x="890" y="366" width="56" height="44" rx="8"/>
+  </g>
+  <rect x="962" y="366" width="56" height="44" rx="8" fill="#dd7c43"/>
+  <path d="M990 400 c-14 -9 -16 -19 -7 -22 c4 -1 6 1 7 3 c1 -2 3 -4 7 -3 c9 3 7 13 -7 22z" fill="#fffdf7"/>
+  <!-- big heart -->
+  <circle cx="1060" cy="470" r="64" fill="#dd7c43"/>
+  <path d="M1060 500 c-34 -22 -38 -46 -20 -52 c9 -3 15 2 20 9 c5 -7 11 -12 20 -9 c18 6 14 30 -20 52z" fill="#fffdf7"/>
+  <!-- sparkles -->
+  <path d="M640 140 l6 14 l14 6 l-14 6 l-6 14 l-6 -14 l-14 -6 l14 -6 z" fill="#dd7c43"/>
+  <path d="M560 470 l5 11 l11 5 l-11 5 l-5 11 l-5 -11 l-11 -5 l11 -5 z" fill="#386377"/>
+</svg>

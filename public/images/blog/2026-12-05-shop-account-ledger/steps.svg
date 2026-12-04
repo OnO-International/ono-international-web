@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 752" role="img" aria-label="アカウント台帳づくりの4ステップ：1 お店のアカウントを洗い出す、2 8つの項目を台帳に書く、3 管理者が1人だけのところを直す、4 見直す日を決める" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="720" height="752" rx="32" fill="#f7f4ec"/>
+<text x="360" y="76" text-anchor="middle" font-size="40" font-weight="800" fill="#272923">台帳づくりの4ステップ</text>
+<rect x="40" y="112" width="640" height="130" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<circle cx="108" cy="177" r="38" fill="#386377"/><text x="108" y="192" text-anchor="middle" font-size="40" font-weight="800" fill="#fffdf7">1</text>
+<text x="172" y="168" font-size="35" font-weight="800" fill="#272923">洗い出す</text>
+<text x="172" y="214" font-size="29" fill="#64665d">使っているサービスを書き出す</text>
+<path d="M360 246 v18 m-14 -12 l14 14 l14 -14" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="270" width="640" height="130" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<circle cx="108" cy="335" r="38" fill="#386377"/><text x="108" y="350" text-anchor="middle" font-size="40" font-weight="800" fill="#fffdf7">2</text>
+<text x="172" y="326" font-size="35" font-weight="800" fill="#272923">8つの項目を書く</text>
+<text x="172" y="372" font-size="29" fill="#64665d">権限を持つ人と更新日も</text>
+<path d="M360 404 v18 m-14 -12 l14 14 l14 -14" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="428" width="640" height="130" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<circle cx="108" cy="493" r="38" fill="#386377"/><text x="108" y="508" text-anchor="middle" font-size="40" font-weight="800" fill="#fffdf7">3</text>
+<text x="172" y="484" font-size="35" font-weight="800" fill="#272923">「1人だけ」を直す</text>
+<text x="172" y="530" font-size="29" fill="#64665d">管理者をもう1人加える</text>
+<path d="M360 562 v18 m-14 -12 l14 14 l14 -14" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="586" width="640" height="130" rx="26" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+<circle cx="108" cy="651" r="38" fill="#dd7c43"/><text x="108" y="666" text-anchor="middle" font-size="40" font-weight="800" fill="#fffdf7">4</text>
+<text x="172" y="642" font-size="35" font-weight="800" fill="#272923">見直す日を決める</text>
+<text x="172" y="688" font-size="29" fill="#64665d">年1回、カレンダーに入れる</text>
+</svg>

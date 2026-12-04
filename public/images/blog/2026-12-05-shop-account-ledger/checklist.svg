@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 780" role="img" aria-label="年末のアカウント確認チェックリスト：辞めた人だけが管理者になっていないか、管理者は2人以上いるか、確認コードの受け取り先は今も使っているか、来年に更新日が来る契約はないか、使っていない有料プランはないか、登録メールのお知らせを誰かが読んでいるか" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="720" height="780" rx="32" fill="#f7f4ec"/>
+<text x="360" y="76" text-anchor="middle" font-size="40" font-weight="800" fill="#272923">年末の確認チェックリスト</text>
+<rect x="40" y="108" width="640" height="636" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<rect x="66" y="152" width="44" height="44" rx="10" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M76 174 l10 10 l18 -20" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="128" y="185" font-size="29" fill="#272923">辞めた人だけが管理者になっていない</text>
+<line x1="66" y1="226" x2="654" y2="226" stroke="#ece8db" stroke-width="3"/>
+<rect x="66" y="252" width="44" height="44" rx="10" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M76 274 l10 10 l18 -20" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="128" y="285" font-size="29" fill="#272923">管理者・権限を持つ人が2人以上</text>
+<line x1="66" y1="326" x2="654" y2="326" stroke="#ece8db" stroke-width="3"/>
+<rect x="66" y="352" width="44" height="44" rx="10" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M76 374 l10 10 l18 -20" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="128" y="385" font-size="29" fill="#272923">コードの受け取り先を今も使っている</text>
+<line x1="66" y1="426" x2="654" y2="426" stroke="#ece8db" stroke-width="3"/>
+<rect x="66" y="452" width="44" height="44" rx="10" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M76 474 l10 10 l18 -20" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="128" y="485" font-size="29" fill="#272923">来年に更新日が来る契約を確認した</text>
+<line x1="66" y1="526" x2="654" y2="526" stroke="#ece8db" stroke-width="3"/>
+<rect x="66" y="552" width="44" height="44" rx="10" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M76 574 l10 10 l18 -20" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="128" y="585" font-size="29" fill="#272923">解約し忘れた有料プランがない</text>
+<line x1="66" y1="626" x2="654" y2="626" stroke="#ece8db" stroke-width="3"/>
+<rect x="66" y="652" width="44" height="44" rx="10" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M76 674 l10 10 l18 -20" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="128" y="685" font-size="29" fill="#272923">登録メールのお知らせを誰かが読む</text>
+</svg>

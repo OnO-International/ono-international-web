@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 960" role="img" aria-label="アカウント台帳に書く8つの項目：サービス名、使い道、ログインIDの種類、権限を持つ人、確認コードの受け取り先、契約・更新日、費用と支払い方法、パスワードの保管場所。パスワードそのものは書かない" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="720" height="960" rx="32" fill="#f7f4ec"/>
+<text x="360" y="76" text-anchor="middle" font-size="40" font-weight="800" fill="#272923">台帳に書く8つの項目</text>
+<rect x="40" y="108" width="640" height="660" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<circle cx="100" cy="160" r="24" fill="#386377"/><text x="100" y="170" text-anchor="middle" font-size="29" font-weight="800" fill="#fffdf7">1</text>
+<text x="146" y="170" font-size="30" font-weight="700" fill="#272923">サービス名</text>
+<line x1="72" y1="202" x2="648" y2="202" stroke="#ece8db" stroke-width="3"/>
+<circle cx="100" cy="240" r="24" fill="#386377"/><text x="100" y="250" text-anchor="middle" font-size="29" font-weight="800" fill="#fffdf7">2</text>
+<text x="146" y="250" font-size="30" font-weight="700" fill="#272923">使い道</text>
+<line x1="72" y1="282" x2="648" y2="282" stroke="#ece8db" stroke-width="3"/>
+<circle cx="100" cy="320" r="24" fill="#386377"/><text x="100" y="330" text-anchor="middle" font-size="29" font-weight="800" fill="#fffdf7">3</text>
+<text x="146" y="330" font-size="30" font-weight="700" fill="#272923">ログインIDの種類</text>
+<line x1="72" y1="362" x2="648" y2="362" stroke="#ece8db" stroke-width="3"/>
+<rect x="56" y="364" width="608" height="72" rx="16" fill="#386377" fill-opacity="0.1"/>
+<circle cx="100" cy="400" r="24" fill="#dd7c43"/><text x="100" y="410" text-anchor="middle" font-size="29" font-weight="800" fill="#fffdf7">4</text>
+<text x="146" y="410" font-size="30" font-weight="800" fill="#272923">権限を持つ人</text>
+<line x1="72" y1="442" x2="648" y2="442" stroke="#ece8db" stroke-width="3"/>
+<rect x="56" y="444" width="608" height="72" rx="16" fill="#386377" fill-opacity="0.1"/>
+<circle cx="100" cy="480" r="24" fill="#dd7c43"/><text x="100" y="490" text-anchor="middle" font-size="29" font-weight="800" fill="#fffdf7">5</text>
+<text x="146" y="490" font-size="30" font-weight="800" fill="#272923">確認コードの受け取り先</text>
+<line x1="72" y1="522" x2="648" y2="522" stroke="#ece8db" stroke-width="3"/>
+<circle cx="100" cy="560" r="24" fill="#386377"/><text x="100" y="570" text-anchor="middle" font-size="29" font-weight="800" fill="#fffdf7">6</text>
+<text x="146" y="570" font-size="30" font-weight="700" fill="#272923">契約・更新日</text>
+<line x1="72" y1="602" x2="648" y2="602" stroke="#ece8db" stroke-width="3"/>
+<circle cx="100" cy="640" r="24" fill="#386377"/><text x="100" y="650" text-anchor="middle" font-size="29" font-weight="800" fill="#fffdf7">7</text>
+<text x="146" y="650" font-size="30" font-weight="700" fill="#272923">費用と支払い方法</text>
+<line x1="72" y1="682" x2="648" y2="682" stroke="#ece8db" stroke-width="3"/>
+<circle cx="100" cy="720" r="24" fill="#386377"/><text x="100" y="730" text-anchor="middle" font-size="29" font-weight="800" fill="#fffdf7">8</text>
+<text x="146" y="730" font-size="30" font-weight="700" fill="#272923">パスワードの保管場所</text>
+<rect x="40" y="796" width="640" height="130" rx="22" fill="#dd7c43" fill-opacity="0.14"/>
+<text x="360" y="850" text-anchor="middle" font-size="31" font-weight="800" fill="#272923">パスワードそのものは書かない</text>
+<text x="360" y="896" text-anchor="middle" font-size="29" fill="#64665d">書くのは「保管場所」だけ</text>
+</svg>

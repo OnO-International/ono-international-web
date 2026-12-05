@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 880" role="img" aria-label="キャンセルの決まりを伝える3つのタイミング：予約したとき（予約ページと確認メッセージに決まりを載せる）、前日（確認メッセージで日時・人数と連絡先を伝える）、当日（遅れるときの連絡先を短く伝える）" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="720" height="880" rx="32" fill="#f7f4ec"/>
+<text x="360" y="76" text-anchor="middle" font-size="40" font-weight="800" fill="#272923">伝える3つのタイミング</text>
+<line x1="92" y1="160" x2="92" y2="725" stroke="#cecec0" stroke-width="8" stroke-linecap="round"/>
+<circle cx="92" cy="225" r="34" fill="#386377"/><circle cx="92" cy="225" r="13" fill="#fffdf7"/>
+<rect x="150" y="120" width="530" height="210" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<text x="182" y="184" font-size="37" font-weight="800" fill="#386377">予約したとき</text>
+<text x="182" y="242" font-size="29" fill="#272923">予約ページと完了</text><text x="182" y="290" font-size="29" fill="#272923">メッセージに決まりを載せる</text>
+<circle cx="92" cy="475" r="34" fill="#dd7c43"/><circle cx="92" cy="475" r="13" fill="#fffdf7"/>
+<rect x="150" y="370" width="530" height="210" rx="26" fill="#fffdf7" stroke="#dd7c43" stroke-width="4"/>
+<text x="182" y="434" font-size="37" font-weight="800" fill="#dd7c43">前日</text>
+<text x="182" y="492" font-size="29" fill="#272923">日時・人数と、変更の</text><text x="182" y="540" font-size="29" fill="#272923">連絡先を確認メッセージで</text>
+<circle cx="92" cy="725" r="34" fill="#386377"/><circle cx="92" cy="725" r="13" fill="#fffdf7"/>
+<rect x="150" y="620" width="530" height="210" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<text x="182" y="684" font-size="37" font-weight="800" fill="#386377">当日</text>
+<text x="182" y="742" font-size="29" fill="#272923">遅れるときの連絡先を</text><text x="182" y="790" font-size="29" fill="#272923">ひと言だけ短く</text>
+</svg>

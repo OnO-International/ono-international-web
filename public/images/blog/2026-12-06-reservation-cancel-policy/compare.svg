@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1010" role="img" aria-label="キャンセル案内の比較：よくある例は、無断キャンセル厳禁、規定のキャンセル料をいただきます、など強い言葉が並び、期限や連絡先が書かれていない。おすすめ例は、前日20時までにご連絡を、電話かLINEでOK、遅れるときもひと言を、連絡先を添える、など期限・方法・連絡先が具体的" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="720" height="1010" rx="32" fill="#f7f4ec"/>
+<text x="360" y="76" text-anchor="middle" font-size="40" font-weight="800" fill="#272923">キャンセル案内を比べる</text>
+<rect x="40" y="108" width="640" height="370" rx="26" fill="#ece8db" stroke="#cecec0" stroke-width="3"/>
+<rect x="70" y="134" width="190" height="52" rx="26" fill="#64665d"/><text x="165" y="171" text-anchor="middle" font-size="29" font-weight="700" fill="#fffdf7">よくある例</text>
+<text x="80" y="240" font-size="29" fill="#272923"><tspan font-weight="800" fill="#64665d">×</tspan> 無断キャンセル厳禁！</text>
+<text x="80" y="300" font-size="29" fill="#272923"><tspan font-weight="800" fill="#64665d">×</tspan> 規定のキャンセル料をいただきます</text>
+<text x="80" y="360" font-size="29" fill="#272923"><tspan font-weight="800" fill="#64665d">×</tspan> 期限も連絡先も書いていない</text>
+<text x="80" y="440" font-size="29" fill="#64665d">→ いつ・どこへ連絡するか不明</text>
+<path d="M360 492 v18 m-14 -12 l14 14 l14 -14" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="530" width="640" height="440" rx="26" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+<rect x="70" y="556" width="190" height="52" rx="26" fill="#386377"/><text x="165" y="593" text-anchor="middle" font-size="29" font-weight="700" fill="#fffdf7">おすすめ例</text>
+<text x="80" y="664" font-size="29" fill="#272923"><tspan font-weight="800" fill="#386377">○</tspan> 前日20時までにご連絡を</text>
+<text x="80" y="724" font-size="29" fill="#272923"><tspan font-weight="800" fill="#386377">○</tspan> 電話かLINEでOKです</text>
+<text x="80" y="784" font-size="29" fill="#272923"><tspan font-weight="800" fill="#386377">○</tspan> 遅れるときもひと言ください</text>
+<text x="80" y="844" font-size="29" fill="#272923"><tspan font-weight="800" fill="#386377">○</tspan> 連絡先〔電話番号〕を添える</text>
+<rect x="70" y="880" width="580" height="64" rx="16" fill="#dd7c43" fill-opacity="0.14"/><text x="360" y="923" text-anchor="middle" font-size="30" font-weight="800" fill="#272923">いつ・どこへ連絡するか分かる</text>
+</svg>

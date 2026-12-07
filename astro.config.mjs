@@ -11,7 +11,7 @@ export default defineConfig({
   output: 'static',
 
   redirects: {
-    '/lp-teamdragon': '/',
+    '/lp-teamdragon': '/teamdragon/',
   },
 
   vite: {

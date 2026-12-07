@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1040" role="img" aria-label="お店によくかかってくる電話の5つの種類：1 営業時間・お休みの確認、2 場所・駐車場の確認、3 予約・空席の問い合わせ、4 予約の変更・キャンセル、5 営業・売り込みの電話。件数の多い上位3つからカードを作る" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="720" height="1040" rx="32" fill="#f7f4ec"/>
+<text x="360" y="76" text-anchor="middle" font-size="40" font-weight="800" fill="#272923">よくある電話は5種類</text>
+<rect x="40" y="116" width="640" height="140" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<circle cx="108" cy="186" r="38" fill="#386377"/><text x="108" y="200" text-anchor="middle" font-size="40" font-weight="800" fill="#fffdf7">1</text>
+<text x="172" y="176" font-size="34" font-weight="800" fill="#272923">営業時間・お休み</text><text x="172" y="222" font-size="29" fill="#64665d">「今日は何時までですか」</text>
+<rect x="40" y="276" width="640" height="140" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<circle cx="108" cy="346" r="38" fill="#386377"/><text x="108" y="360" text-anchor="middle" font-size="40" font-weight="800" fill="#fffdf7">2</text>
+<text x="172" y="336" font-size="34" font-weight="800" fill="#272923">場所・駐車場</text><text x="172" y="382" font-size="29" fill="#64665d">「車で行けますか」</text>
+<rect x="40" y="436" width="640" height="140" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<circle cx="108" cy="506" r="38" fill="#386377"/><text x="108" y="520" text-anchor="middle" font-size="40" font-weight="800" fill="#fffdf7">3</text>
+<text x="172" y="496" font-size="34" font-weight="800" fill="#272923">予約・空席</text><text x="172" y="542" font-size="29" fill="#64665d">「今夜4名で入れますか」</text>
+<rect x="40" y="596" width="640" height="140" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<circle cx="108" cy="666" r="38" fill="#386377"/><text x="108" y="680" text-anchor="middle" font-size="40" font-weight="800" fill="#fffdf7">4</text>
+<text x="172" y="656" font-size="34" font-weight="800" fill="#272923">予約の変更・キャンセル</text><text x="172" y="702" font-size="29" fill="#64665d">「1人減りました」</text>
+<rect x="40" y="756" width="640" height="140" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<circle cx="108" cy="826" r="38" fill="#64665d"/><text x="108" y="840" text-anchor="middle" font-size="40" font-weight="800" fill="#fffdf7">5</text>
+<text x="172" y="816" font-size="34" font-weight="800" fill="#272923">営業・売り込み</text><text x="172" y="862" font-size="29" fill="#64665d">その場では決めない</text>
+<rect x="40" y="930" width="640" height="76" rx="20" fill="#dd7c43"/>
+<text x="360" y="979" text-anchor="middle" font-size="30" font-weight="800" fill="#fffdf7">多い上位3つからカードを作る</text>
+</svg>

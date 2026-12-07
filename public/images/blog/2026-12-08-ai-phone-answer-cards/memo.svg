@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1080" role="img" aria-label="予約電話の聞き取りメモ：日にちと曜日、時間、人数、お名前、連絡先、コースやメニュー、アレルギーや要望、受けた人の名前の8項目。最後に日時・曜日・人数を復唱する" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="720" height="1080" rx="32" fill="#f7f4ec"/>
+<text x="360" y="76" text-anchor="middle" font-size="40" font-weight="800" fill="#272923">予約電話の聞き取りメモ</text>
+<rect x="40" y="116" width="640" height="760" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<rect x="300" y="100" width="120" height="34" rx="10" fill="#ece8db" stroke="#cecec0" stroke-width="3"/>
+<text x="84" y="194" font-size="30" font-weight="700" fill="#272923">日にち・曜日</text><line x1="360" y1="208" x2="636" y2="208" stroke="#cecec0" stroke-width="3"/>
+<rect x="60" y="164" width="10" height="38" rx="5" fill="#386377"/>
+<text x="84" y="282" font-size="30" font-weight="700" fill="#272923">時間</text><line x1="360" y1="296" x2="636" y2="296" stroke="#cecec0" stroke-width="3"/>
+<rect x="60" y="252" width="10" height="38" rx="5" fill="#386377"/>
+<text x="84" y="370" font-size="30" font-weight="700" fill="#272923">人数</text><line x1="360" y1="384" x2="636" y2="384" stroke="#cecec0" stroke-width="3"/>
+<rect x="60" y="340" width="10" height="38" rx="5" fill="#386377"/>
+<text x="84" y="458" font-size="30" font-weight="700" fill="#272923">お名前</text><line x1="360" y1="472" x2="636" y2="472" stroke="#cecec0" stroke-width="3"/>
+<rect x="60" y="428" width="10" height="38" rx="5" fill="#386377"/>
+<text x="84" y="546" font-size="30" font-weight="700" fill="#272923">連絡先</text><line x1="360" y1="560" x2="636" y2="560" stroke="#cecec0" stroke-width="3"/>
+<rect x="60" y="516" width="10" height="38" rx="5" fill="#386377"/>
+<text x="84" y="634" font-size="30" font-weight="700" fill="#272923">コース・メニュー</text><line x1="360" y1="648" x2="636" y2="648" stroke="#cecec0" stroke-width="3"/>
+<rect x="60" y="604" width="10" height="38" rx="5" fill="#386377"/>
+<text x="84" y="722" font-size="30" font-weight="700" fill="#272923">アレルギー・要望</text><line x1="360" y1="736" x2="636" y2="736" stroke="#cecec0" stroke-width="3"/>
+<rect x="60" y="692" width="10" height="38" rx="5" fill="#386377"/>
+<text x="84" y="810" font-size="30" font-weight="700" fill="#272923">受けた人</text><line x1="360" y1="824" x2="636" y2="824" stroke="#cecec0" stroke-width="3"/>
+<rect x="60" y="780" width="10" height="38" rx="5" fill="#386377"/>
+<rect x="40" y="904" width="640" height="144" rx="24" fill="#dd7c43"/>
+<text x="360" y="962" text-anchor="middle" font-size="35" font-weight="800" fill="#fffdf7">切る前に復唱する</text>
+<text x="360" y="1012" text-anchor="middle" font-size="29" fill="#fffdf7">日時・曜日・人数を声に出して確認</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1000" role="img" aria-label="受け答えカードの例（駐車場を聞かれたとき）：出だしは、お電話ありがとうございます、店名です。答えは、店舗前に2台ございます、満車のときは向かいの有料駐車場をご利用ください。締めは、お気をつけてお越しください。カードは電話の近くに置き、見ながら話す" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="720" height="1000" rx="32" fill="#f7f4ec"/>
+<text x="360" y="76" text-anchor="middle" font-size="40" font-weight="800" fill="#272923">受け答えカードの例</text>
+<rect x="40" y="116" width="640" height="760" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<path d="M40 142 a26 26 0 0 1 26 -26 h588 a26 26 0 0 1 26 26 v70 h-640 z" fill="#386377"/>
+<text x="76" y="180" font-size="36" font-weight="800" fill="#fffdf7">用件：駐車場を聞かれたら</text>
+<rect x="76" y="248" width="120" height="46" rx="23" fill="#ece8db"/>
+<text x="136" y="281" text-anchor="middle" font-size="29" font-weight="700" fill="#386377">出だし</text>
+<text x="76" y="342" font-size="30" fill="#272923">「お電話ありがとうございます。</text>
+<text x="76" y="386" font-size="30" fill="#272923">〔店名〕です」</text>
+<line x1="76" y1="420" x2="644" y2="420" stroke="#cecec0" stroke-width="3" stroke-dasharray="8 10"/>
+<rect x="76" y="448" width="120" height="46" rx="23" fill="#dd7c43"/>
+<text x="136" y="481" text-anchor="middle" font-size="29" font-weight="700" fill="#fffdf7">答え</text>
+<text x="76" y="542" font-size="30" font-weight="700" fill="#272923">「店舗前に2台ございます。</text>
+<text x="76" y="586" font-size="30" fill="#272923">満車のときは、向かいの</text>
+<text x="76" y="630" font-size="30" fill="#272923">有料駐車場をご利用ください」</text>
+<line x1="76" y1="664" x2="644" y2="664" stroke="#cecec0" stroke-width="3" stroke-dasharray="8 10"/>
+<rect x="76" y="692" width="120" height="46" rx="23" fill="#ece8db"/>
+<text x="136" y="725" text-anchor="middle" font-size="29" font-weight="700" fill="#386377">締め</text>
+<text x="76" y="790" font-size="30" fill="#272923">「お気をつけてお越しください」</text>
+<rect x="40" y="904" width="640" height="68" rx="20" fill="#ece8db"/>
+<text x="360" y="948" text-anchor="middle" font-size="29" font-weight="700" fill="#272923">電話の近くに置いて、見ながら話す</text>
+</svg>

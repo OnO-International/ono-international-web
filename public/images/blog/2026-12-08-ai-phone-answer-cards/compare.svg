@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1290" role="img" aria-label="電話の受け答えの比較：よくある例は、近くにあります、たぶん空いていると思います、担当がいないので分かりません、と答えがあいまい。おすすめ例は、店舗前に2台です、お席を確認しますので30秒ほどお待ちください、確認して15分以内に折り返します、と具体的" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="720" height="1290" rx="32" fill="#f7f4ec"/>
+<text x="360" y="76" text-anchor="middle" font-size="38" font-weight="800" fill="#272923">電話の受け答えを比べると</text>
+<rect x="40" y="112" width="640" height="540" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<text x="70" y="170" font-size="35" font-weight="800" fill="#64665d">よくある例</text>
+<circle cx="628" cy="158" r="24" fill="none" stroke="#64665d" stroke-width="5"/><path d="M616 158 h24" stroke="#64665d" stroke-width="5" stroke-linecap="round"/>
+<rect x="60" y="200" width="600" height="124" rx="18" fill="#ece8db"/>
+<text x="88" y="250" font-size="31" font-weight="700" fill="#272923">「近くにあります」</text><text x="88" y="294" font-size="29" fill="#64665d">→ 場所が分からない</text>
+<rect x="60" y="344" width="600" height="124" rx="18" fill="#ece8db"/>
+<text x="88" y="394" font-size="31" font-weight="700" fill="#272923">「たぶん空いていると思います」</text><text x="88" y="438" font-size="29" fill="#64665d">→ 当日に席がないことも</text>
+<rect x="60" y="488" width="600" height="124" rx="18" fill="#ece8db"/>
+<text x="88" y="538" font-size="31" font-weight="700" fill="#272923">「担当がいないので分かりません」</text><text x="88" y="582" font-size="29" fill="#64665d">→ いつ分かるか伝わらない</text>
+<path d="M360 668 v30 m-18 -16 l18 18 l18 -18" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="716" width="640" height="540" rx="26" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+<text x="70" y="774" font-size="35" font-weight="800" fill="#386377">おすすめ例</text>
+<circle cx="628" cy="762" r="24" fill="#dd7c43"/><path d="M616 762 l8 9 l14 -16" fill="none" stroke="#fffdf7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="60" y="804" width="600" height="124" rx="18" fill="#f7f4ec"/>
+<text x="88" y="854" font-size="31" font-weight="700" fill="#386377">「店舗前に2台です」</text><text x="88" y="898" font-size="29" fill="#64665d">満車なら向かいの駐車場へ</text>
+<rect x="60" y="948" width="600" height="124" rx="18" fill="#f7f4ec"/>
+<text x="88" y="998" font-size="31" font-weight="700" fill="#386377">「お席を確認します」</text><text x="88" y="1042" font-size="29" fill="#64665d">30秒ほどお待ちください</text>
+<rect x="60" y="1092" width="600" height="124" rx="18" fill="#f7f4ec"/>
+<text x="88" y="1142" font-size="31" font-weight="700" fill="#386377">「確認して折り返します」</text><text x="88" y="1186" font-size="29" fill="#64665d">15分以内にお電話します</text>
+</svg>

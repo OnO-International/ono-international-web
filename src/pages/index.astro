@@ -40,7 +40,8 @@ const services = [
     title: 'フリーダイビング講習',
     desc: '安全で楽しいフリーダイビングの世界へ。初心者から上級者まで、法人福利厚生としても対応。',
     lpHref: `${import.meta.env.BASE_URL}services/freediving`,
-    contactHref: `${import.meta.env.BASE_URL}contact`,
+    contactHref: `${base}teamdragon/`,
+    contactLabel: 'Team Dragon 公式サイト',
   },
 ];
 ---
@@ -55,7 +56,7 @@ const services = [
       <div><p>実店舗 Web集客支援パッケージ</p><p>ホームページ制作・SEO・MEO・Google口コミ対策。<br/>月額8万円、制作費・ドメイン・更新費用込み。</p><span class="text-link">詳しく見る ↗</span></div><span class="feature-arrow" aria-hidden="true">↗</span>
     </a>
     <div class="service-list">
-      {services.map((service, i) => <article class="service-row"><span class="service-no">0{i + 1}</span><div><h3>{service.title}</h3><p>{service.desc}</p></div><div class="service-row-links"><a href={service.lpHref} aria-label={`${service.title}を詳しく見る`}>詳しく見る <span>↗</span></a><a href={service.contactHref}>このサービスを相談する ↗</a></div></article>)}
+      {services.map((service, i) => <article class="service-row"><span class="service-no">0{i + 1}</span><div><h3>{service.title}</h3><p>{service.desc}</p></div><div class="service-row-links"><a href={service.lpHref} aria-label={`${service.title}を詳しく見る`}>詳しく見る <span>↗</span></a><a href={service.contactHref}>{service.contactLabel ?? 'このサービスを相談する'} ↗</a></div></article>)}
     </div>
   </section>
 

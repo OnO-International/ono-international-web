@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 860" role="img" aria-label="紹介する前のチェックリスト：本人からOKの返事がある、載せる場所・表記の希望を守る、写っている他の方の了承がある、写真を勝手に加工していない、お客様の文章を書き換えていない、OKの内容を記録に残した" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif"><rect width="720" height="860" rx="32" fill="#f7f4ec"/><text x="360" y="78" text-anchor="middle" font-size="38" font-weight="800" fill="#272923">紹介する前のチェックリスト</text><rect x="40" y="116" width="640" height="700" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<rect x="76" y="156" width="40" height="40" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M84 176 l10 10 l20 -22" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="140" y="188" font-size="30" fill="#272923">本人から「OK」の返事がある</text>
+<rect x="76" y="232" width="568" height="2" fill="#ece8db"/>
+<rect x="76" y="266" width="40" height="40" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M84 286 l10 10 l20 -22" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="140" y="298" font-size="30" fill="#272923">載せる場所・表記の希望を守る</text>
+<rect x="76" y="342" width="568" height="2" fill="#ece8db"/>
+<rect x="76" y="376" width="40" height="40" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M84 396 l10 10 l20 -22" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="140" y="408" font-size="30" fill="#272923">写っている他の方の了承がある</text>
+<rect x="76" y="452" width="568" height="2" fill="#ece8db"/>
+<rect x="76" y="486" width="40" height="40" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M84 506 l10 10 l20 -22" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="140" y="518" font-size="30" fill="#272923">写真を勝手に加工していない</text>
+<rect x="76" y="562" width="568" height="2" fill="#ece8db"/>
+<rect x="76" y="596" width="40" height="40" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M84 616 l10 10 l20 -22" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="140" y="628" font-size="30" fill="#272923">お客様の文章を書き換えていない</text>
+<rect x="76" y="672" width="568" height="2" fill="#ece8db"/>
+<rect x="76" y="706" width="40" height="40" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M84 726 l10 10 l20 -22" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="140" y="738" font-size="30" fill="#272923">OKの内容を記録に残した</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="お店のルール表の横に盾とチェックマークがあり、スタッフのスマートフォンとAIの吹き出しが安全につながっているイラスト">
+  <rect width="1200" height="630" fill="#f7f4ec"/>
+  <circle cx="1080" cy="80" r="180" fill="#ece8db"/>
+  <circle cx="110" cy="570" r="150" fill="#ece8db"/>
+  <path d="M0 480 C 260 430, 440 530, 720 478 S 1060 440, 1200 490 L1200 630 L0 630 Z" fill="#386377" opacity="0.08"/>
+  <!-- rule sheet -->
+  <rect x="120" y="80" width="330" height="440" rx="28" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+  <rect x="120" y="80" width="330" height="22" rx="11" fill="#386377"/>
+  <rect x="160" y="130" width="160" height="20" rx="10" fill="#386377" opacity="0.3"/>
+  <g>
+    <circle cx="178" cy="200" r="18" fill="#386377"/><path d="M169 200 l6 6 l12 -13" fill="none" stroke="#fffdf7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="212" y="192" width="190" height="16" rx="8" fill="#cecec0"/>
+    <circle cx="178" cy="264" r="18" fill="#386377"/><path d="M169 264 l6 6 l12 -13" fill="none" stroke="#fffdf7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="212" y="256" width="160" height="16" rx="8" fill="#cecec0"/>
+    <circle cx="178" cy="328" r="18" fill="#dd7c43"/><path d="M170 328 q4 -6 8 0 t8 0" fill="none" stroke="#fffdf7" stroke-width="5" stroke-linecap="round"/>
+    <rect x="212" y="320" width="180" height="16" rx="8" fill="#cecec0"/>
+    <circle cx="178" cy="392" r="18" fill="#272923"/><path d="M171 385 l14 14 m0 -14 l-14 14" fill="none" stroke="#fffdf7" stroke-width="5" stroke-linecap="round"/>
+    <rect x="212" y="384" width="150" height="16" rx="8" fill="#cecec0"/>
+    <rect x="160" y="444" width="250" height="44" rx="22" fill="#ece8db"/>
+  </g>
+  <!-- shield -->
+  <path d="M600 150 L690 185 L690 280 C690 350 645 395 600 415 C555 395 510 350 510 280 L510 185 Z" fill="#386377"/>
+  <path d="M600 178 L666 204 L666 280 C666 334 632 370 600 386 Z" fill="#fffdf7" opacity="0.15"/>
+  <path d="M562 285 l26 26 l52 -56" fill="none" stroke="#fffdf7" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- dashed links -->
+  <path d="M460 300 L 500 300" stroke="#386377" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 14"/>
+  <path d="M700 300 C 740 300, 760 300, 800 300" fill="none" stroke="#386377" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 14"/>
+  <!-- phone -->
+  <rect x="820" y="140" width="210" height="370" rx="32" fill="#272923"/>
+  <rect x="834" y="160" width="182" height="330" rx="22" fill="#fffdf7"/>
+  <rect x="890" y="168" width="70" height="8" rx="4" fill="#cecec0"/>
+  <rect x="852" y="206" width="120" height="40" rx="16" fill="#ece8db"/>
+  <rect x="880" y="264" width="118" height="40" rx="16" fill="#386377" opacity="0.25"/>
+  <rect x="852" y="322" width="130" height="40" rx="16" fill="#ece8db"/>
+  <rect x="852" y="410" width="146" height="50" rx="25" fill="#dd7c43"/>
+  <path d="M908 435 l10 10 l20 -22" fill="none" stroke="#fffdf7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- AI bubble -->
+  <path d="M1040 120 h80 a24 24 0 0 1 24 24 v50 a24 24 0 0 1 -24 24 h-46 l-22 22 v-22 h-12 a24 24 0 0 1 -24 -24 v-50 a24 24 0 0 1 24 -24 z" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+  <path d="M1080 146 l7 16 l16 7 l-16 7 l-7 16 l-7 -16 l-16 -7 l16 -7 z" fill="#386377"/>
+  <!-- people dots -->
+  <circle cx="300" cy="575" r="22" fill="#dd7c43"/><rect x="276" y="598" width="48" height="32" rx="16" fill="#dd7c43"/>
+  <circle cx="370" cy="575" r="22" fill="#386377"/><rect x="346" y="598" width="48" height="32" rx="16" fill="#386377"/>
+  <circle cx="440" cy="575" r="22" fill="#64665d"/><rect x="416" y="598" width="48" height="32" rx="16" fill="#64665d"/>
+</svg>

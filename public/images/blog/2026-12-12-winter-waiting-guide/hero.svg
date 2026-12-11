@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="冬の店先に順番待ちの案内ボードと受付表が置かれ、マフラーを巻いたお客様が砂時計の横で待っているイラスト">
+  <rect width="1200" height="630" fill="#f7f4ec"/>
+  <circle cx="1080" cy="90" r="180" fill="#ece8db"/>
+  <circle cx="100" cy="560" r="150" fill="#ece8db"/>
+  <path d="M0 500 C 260 460, 460 540, 740 500 S 1060 470, 1200 510 L1200 630 L0 630 Z" fill="#386377" opacity="0.08"/>
+  <!-- snowflakes -->
+  <g stroke="#cecec0" stroke-width="5" stroke-linecap="round">
+    <path d="M160 110 v36 m-18 -18 h36 m-26 -13 l26 26 m0 -26 l-26 26"/>
+    <path d="M560 70 v28 m-14 -14 h28 m-20 -10 l20 20 m0 -20 l-20 20"/>
+    <path d="M1010 250 v32 m-16 -16 h32 m-23 -12 l23 23 m0 -23 l-23 23"/>
+    <path d="M760 110 v24 m-12 -12 h24"/>
+  </g>
+  <!-- storefront -->
+  <rect x="250" y="150" width="420" height="370" rx="10" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+  <path d="M230 150 h460 l-20 60 h-420 z" fill="#386377"/>
+  <g fill="#fffdf7" opacity="0.25">
+    <rect x="270" y="150" width="40" height="60"/><rect x="350" y="150" width="40" height="60"/><rect x="430" y="150" width="40" height="60"/><rect x="510" y="150" width="40" height="60"/><rect x="590" y="150" width="40" height="60"/>
+  </g>
+  <path d="M250 210 q21 22 42 0 q21 22 42 0 q21 22 42 0 q21 22 42 0 q21 22 42 0 q21 22 42 0 q21 22 42 0 q21 22 42 0 q21 22 42 0 q21 22 42 0" fill="#386377"/>
+  <!-- window with warm light -->
+  <rect x="285" y="260" width="180" height="150" rx="14" fill="#dd7c43" opacity="0.22"/>
+  <rect x="285" y="260" width="180" height="150" rx="14" fill="none" stroke="#cecec0" stroke-width="3"/>
+  <path d="M375 260 v150 M285 335 h180" stroke="#cecec0" stroke-width="3"/>
+  <!-- door -->
+  <rect x="510" y="260" width="120" height="260" rx="12" fill="#ece8db" stroke="#cecec0" stroke-width="3"/>
+  <circle cx="610" cy="395" r="7" fill="#64665d"/>
+  <!-- reception clipboard on stand -->
+  <rect x="452" y="430" width="10" height="90" fill="#64665d"/>
+  <rect x="412" y="400" width="90" height="56" rx="8" fill="#fffdf7" stroke="#272923" stroke-width="4"/>
+  <rect x="440" y="392" width="34" height="14" rx="5" fill="#272923"/>
+  <rect x="424" y="420" width="64" height="7" rx="3" fill="#cecec0"/>
+  <rect x="424" y="436" width="48" height="7" rx="3" fill="#cecec0"/>
+  <!-- A-frame sign board -->
+  <path d="M730 300 L700 520 M830 300 L860 520" stroke="#64665d" stroke-width="8" stroke-linecap="round"/>
+  <rect x="705" y="280" width="150" height="190" rx="16" fill="#272923"/>
+  <rect x="725" y="306" width="90" height="14" rx="7" fill="#fffdf7" opacity="0.85"/>
+  <circle cx="738" cy="352" r="9" fill="#dd7c43"/><rect x="756" y="346" width="76" height="12" rx="6" fill="#fffdf7" opacity="0.6"/>
+  <circle cx="738" cy="390" r="9" fill="#dd7c43"/><rect x="756" y="384" width="64" height="12" rx="6" fill="#fffdf7" opacity="0.6"/>
+  <circle cx="738" cy="428" r="9" fill="#dd7c43"/><rect x="756" y="422" width="70" height="12" rx="6" fill="#fffdf7" opacity="0.6"/>
+  <!-- hourglass -->
+  <g transform="translate(1128 380)">
+    <rect x="-42" y="-80" width="84" height="12" rx="6" fill="#386377"/>
+    <rect x="-42" y="68" width="84" height="12" rx="6" fill="#386377"/>
+    <path d="M-32 -68 h64 c0 36 -26 48 -26 68 c0 20 26 32 26 68 h-64 c0 -36 26 -48 26 -68 c0 -20 -26 -32 -26 -68 z" fill="#fffdf7" stroke="#386377" stroke-width="5"/>
+    <path d="M-18 -40 h36 c-4 16 -14 24 -18 34 c-4 -10 -14 -18 -18 -34 z" fill="#dd7c43"/>
+    <path d="M-22 60 c4 -18 14 -24 22 -26 c8 2 18 8 22 26 z" fill="#dd7c43"/>
+  </g>
+  <!-- waiting customers with scarves -->
+  <g>
+    <circle cx="935" cy="360" r="34" fill="#64665d"/>
+    <path d="M885 520 v-90 a50 50 0 0 1 100 0 v90 z" fill="#386377"/>
+    <rect x="903" y="390" width="64" height="20" rx="10" fill="#dd7c43"/>
+    <rect x="945" y="398" width="16" height="48" rx="8" fill="#dd7c43"/>
+  </g>
+  <g>
+    <circle cx="1030" cy="390" r="28" fill="#272923"/>
+    <path d="M990 520 v-72 a40 40 0 0 1 80 0 v72 z" fill="#64665d"/>
+    <rect x="1004" y="414" width="52" height="17" rx="8" fill="#fffdf7"/>
+    <!-- warm cup -->
+    <rect x="1040" y="455" width="26" height="30" rx="5" fill="#fffdf7" stroke="#272923" stroke-width="3"/>
+    <path d="M1046 446 q4 -8 0 -16 M1058 446 q4 -8 0 -16" fill="none" stroke="#cecec0" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- ground line -->
+  <rect x="200" y="518" width="960" height="6" rx="3" fill="#cecec0"/>
+</svg>

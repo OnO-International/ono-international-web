@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 790" role="img" aria-label="順番待ち案内のチェックリスト：受付方法が一目で分かる、待ち時間は目安と書いてある、待つ場所と歩道のお願いがある、戻る時間と不在時の扱いがある、できない配慮は書いていない、スタッフ全員が同じ説明をできる。週に1回、実際の待ち方を見て直す" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif"><rect width="720" height="790" rx="32" fill="#f7f4ec"/><text x="360" y="76" text-anchor="middle" font-size="40" font-weight="800" fill="#272923">貼る前のチェックリスト</text>
+<rect x="40" y="116" width="640" height="510" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="72" y="150" width="40" height="40" rx="8" stroke="#386377" stroke-width="4"/><path d="M81 170 l8 8 l15 -17" stroke="#dd7c43" stroke-width="6"/>
+<rect x="72" y="230" width="40" height="40" rx="8" stroke="#386377" stroke-width="4"/><path d="M81 250 l8 8 l15 -17" stroke="#dd7c43" stroke-width="6"/>
+<rect x="72" y="310" width="40" height="40" rx="8" stroke="#386377" stroke-width="4"/><path d="M81 330 l8 8 l15 -17" stroke="#dd7c43" stroke-width="6"/>
+<rect x="72" y="390" width="40" height="40" rx="8" stroke="#386377" stroke-width="4"/><path d="M81 410 l8 8 l15 -17" stroke="#dd7c43" stroke-width="6"/>
+<rect x="72" y="470" width="40" height="40" rx="8" stroke="#386377" stroke-width="4"/><path d="M81 490 l8 8 l15 -17" stroke="#dd7c43" stroke-width="6"/>
+<rect x="72" y="550" width="40" height="40" rx="8" stroke="#386377" stroke-width="4"/><path d="M81 570 l8 8 l15 -17" stroke="#dd7c43" stroke-width="6"/>
+</g>
+<g stroke="#ece8db" stroke-width="2"><path d="M72 210 h576 M72 290 h576 M72 370 h576 M72 450 h576 M72 530 h576"/></g>
+<g font-size="29" fill="#272923"><text x="132" y="181">受付方法が一目で分かる</text><text x="132" y="261">待ち時間は「目安」と書いた</text><text x="132" y="341">待つ場所と歩道のお願いがある</text><text x="132" y="421">戻る時間と不在時の扱いがある</text><text x="132" y="501">できない配慮は書いていない</text><text x="132" y="581">スタッフ全員が同じ説明をできる</text></g>
+<rect x="40" y="650" width="640" height="100" rx="22" fill="#386377"/><text x="360" y="712" text-anchor="middle" font-size="31" font-weight="700" fill="#fffdf7">週に1回、実際の待ち方を見て直す</text>
+</svg>

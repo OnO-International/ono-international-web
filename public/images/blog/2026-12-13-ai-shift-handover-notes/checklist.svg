@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 860" role="img" aria-label="引き継ぎメモのチェックリスト：5つの項目がそろっている、数と時間が具体的に書いてある、やることに担当と期限がある、お客様の個人情報を書いていない、AIが書き足した内容がない、置き場所が決めた1か所。月に1回、項目を見直す" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif"><rect width="720" height="860" rx="32" fill="#f7f4ec"/><text x="360" y="76" text-anchor="middle" font-size="40" font-weight="800" fill="#272923">渡す前のチェックリスト</text>
+<rect x="40" y="116" width="640" height="570" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<rect x="70" y="154" width="40" height="40" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M78 174 l9 9 l17 -19" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="130" y="185" font-size="29" fill="#272923">5つの項目がそろっている</text>
+<path d="M70 222 h580" stroke="#ece8db" stroke-width="3"/>
+<rect x="70" y="242" width="40" height="40" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M78 262 l9 9 l17 -19" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="130" y="273" font-size="29" fill="#272923">数と時間が具体的に書いてある</text>
+<path d="M70 310 h580" stroke="#ece8db" stroke-width="3"/>
+<rect x="70" y="330" width="40" height="40" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M78 350 l9 9 l17 -19" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="130" y="361" font-size="29" fill="#272923">やることに担当と期限がある</text>
+<path d="M70 398 h580" stroke="#ece8db" stroke-width="3"/>
+<rect x="70" y="418" width="40" height="40" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M78 438 l9 9 l17 -19" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="130" y="449" font-size="29" fill="#272923">お客様の個人情報を書いていない</text>
+<path d="M70 486 h580" stroke="#ece8db" stroke-width="3"/>
+<rect x="70" y="506" width="40" height="40" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M78 526 l9 9 l17 -19" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="130" y="537" font-size="29" fill="#272923">AIが書き足した内容がない</text>
+<path d="M70 574 h580" stroke="#ece8db" stroke-width="3"/>
+<rect x="70" y="594" width="40" height="40" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M78 614 l9 9 l17 -19" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="130" y="625" font-size="29" fill="#272923">置き場所が決めた1か所</text>
+<rect x="40" y="716" width="640" height="104" rx="22" fill="#386377"/><text x="360" y="780" text-anchor="middle" font-size="35" font-weight="800" fill="#fffdf7">月に1回、項目を見直す</text>
+</svg>

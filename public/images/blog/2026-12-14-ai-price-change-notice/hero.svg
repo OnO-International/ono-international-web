@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="お店のメニュー表の値札が新しい値札に差し替えられ、お知らせのカードとスマートフォンの地図ピンが並んでいるイラスト">
+  <rect width="1200" height="630" fill="#f7f4ec"/>
+  <circle cx="1080" cy="100" r="190" fill="#ece8db"/>
+  <circle cx="110" cy="560" r="150" fill="#ece8db"/>
+  <path d="M0 490 C 260 440, 440 540, 720 490 S 1060 450, 1200 500 L1200 630 L0 630 Z" fill="#386377" opacity="0.08"/>
+  <!-- menu board -->
+  <rect x="110" y="92" width="400" height="460" rx="30" fill="#fffdf7" stroke="#cecec0" stroke-width="4"/>
+  <rect x="110" y="92" width="400" height="74" rx="30" fill="#386377"/>
+  <rect x="110" y="136" width="400" height="30" fill="#386377"/>
+  <rect x="220" y="118" width="180" height="20" rx="10" fill="#fffdf7" opacity="0.7"/>
+  <!-- menu rows -->
+  <g>
+    <circle cx="168" cy="222" r="22" fill="#ece8db"/>
+    <rect x="206" y="210" width="150" height="14" rx="7" fill="#cecec0"/>
+    <rect x="206" y="234" width="100" height="10" rx="5" fill="#ece8db"/>
+    <rect x="390" y="204" width="90" height="40" rx="12" fill="#ece8db"/>
+    <circle cx="168" cy="312" r="22" fill="#ece8db"/>
+    <rect x="206" y="300" width="130" height="14" rx="7" fill="#cecec0"/>
+    <rect x="206" y="324" width="110" height="10" rx="5" fill="#ece8db"/>
+    <circle cx="168" cy="402" r="22" fill="#ece8db"/>
+    <rect x="206" y="390" width="160" height="14" rx="7" fill="#cecec0"/>
+    <rect x="206" y="414" width="90" height="10" rx="5" fill="#ece8db"/>
+    <rect x="390" y="384" width="90" height="40" rx="12" fill="#ece8db"/>
+    <rect x="150" y="470" width="320" height="50" rx="16" fill="#ece8db"/>
+    <rect x="176" y="489" width="200" height="12" rx="6" fill="#cecec0"/>
+  </g>
+  <!-- old price tag (dashed, lifted) -->
+  <rect x="388" y="292" width="94" height="44" rx="12" fill="none" stroke="#cecec0" stroke-width="3" stroke-dasharray="8 8"/>
+  <!-- new price tag -->
+  <g transform="rotate(-8 590 250)">
+    <path d="M548 222 h96 a12 12 0 0 1 12 12 v36 a12 12 0 0 1 -12 12 h-96 l-24 -30 z" fill="#dd7c43"/>
+    <circle cx="546" cy="252" r="7" fill="#fffdf7"/>
+    <rect x="572" y="244" width="64" height="16" rx="8" fill="#fffdf7"/>
+  </g>
+  <path d="M560 300 C 530 330, 510 320, 494 316" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 14"/>
+  <path d="M508 302 L 492 316 L 510 328" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- notice card -->
+  <g transform="translate(-60 0)">
+  <rect x="640" y="330" width="300" height="210" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+  <circle cx="690" cy="378" r="24" fill="#386377"/>
+  <path d="M690 364 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4 z" fill="#fffdf7"/>
+  <rect x="728" y="368" width="150" height="18" rx="9" fill="#386377" opacity="0.25"/>
+  <rect x="672" y="422" width="236" height="12" rx="6" fill="#cecec0"/>
+  <rect x="672" y="446" width="210" height="12" rx="6" fill="#cecec0"/>
+  <rect x="672" y="470" width="222" height="12" rx="6" fill="#cecec0"/>
+  <path d="M672 504 c10 -14 26 -14 26 0 c0 -14 16 -14 26 0 c0 14 -26 26 -26 26 s-26 -12 -26 -26 z" fill="#dd7c43" opacity="0.85"/>
+  </g>
+  <!-- phone -->
+  <rect x="900" y="120" width="200" height="340" rx="30" fill="#272923"/>
+  <rect x="912" y="138" width="176" height="306" rx="20" fill="#fffdf7"/>
+  <rect x="972" y="146" width="56" height="8" rx="4" fill="#cecec0"/>
+  <rect x="926" y="170" width="148" height="120" rx="14" fill="#ece8db"/>
+  <path d="M926 250 L980 210 L1030 240 L1074 214" fill="none" stroke="#cecec0" stroke-width="6"/>
+  <path d="M1000 176 c-20 0 -34 14 -34 32 c0 26 34 56 34 56 s34 -30 34 -56 c0 -18 -14 -32 -34 -32 z" fill="#dd7c43"/>
+  <circle cx="1000" cy="208" r="12" fill="#fffdf7"/>
+  <rect x="926" y="310" width="148" height="12" rx="6" fill="#cecec0"/>
+  <rect x="926" y="334" width="110" height="12" rx="6" fill="#cecec0"/>
+  <rect x="926" y="370" width="148" height="52" rx="12" fill="#386377" opacity="0.15"/>
+  <circle cx="954" cy="396" r="14" fill="#386377"/>
+  <path d="M947 396 l5 5 l10 -10" fill="none" stroke="#fffdf7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="978" y="390" width="80" height="12" rx="6" fill="#386377" opacity="0.5"/>
+</svg>

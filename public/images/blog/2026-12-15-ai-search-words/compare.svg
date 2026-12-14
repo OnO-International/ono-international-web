@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1000" role="img" aria-label="よくある紹介文の言葉とお客様が使う言葉の比較：お店側は「創作和食」「上質な空間」「こだわりの施術」と書きがち。お客様は「駅近 ランチ 個室」「子連れ OK」「当日予約 できる」のように、場面や条件で探す" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="720" height="1000" rx="32" fill="#f7f4ec"/>
+<text x="360" y="80" text-anchor="middle" font-size="38" font-weight="800" fill="#272923">お店の言葉とお客様の言葉</text>
+<rect x="40" y="120" width="640" height="340" rx="26" fill="#ece8db" stroke="#cecec0" stroke-width="3"/>
+<text x="80" y="182" font-size="35" font-weight="800" fill="#64665d">よくある紹介文の言葉</text>
+<rect x="80" y="214" width="560" height="64" rx="32" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<text x="120" y="257" font-size="30" fill="#64665d">こだわりの創作和食</text>
+<rect x="80" y="292" width="560" height="64" rx="32" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<text x="120" y="335" font-size="30" fill="#64665d">上質なくつろぎ空間</text>
+<rect x="80" y="370" width="560" height="64" rx="32" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<text x="120" y="413" font-size="30" fill="#64665d">こだわりの施術</text>
+<path d="M360 478 v40 m-22 -20 l22 22 l22 -22" fill="none" stroke="#dd7c43" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="540" width="640" height="340" rx="26" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+<text x="80" y="602" font-size="35" font-weight="800" fill="#386377">お客様が検索する言葉</text>
+<rect x="80" y="634" width="560" height="64" rx="32" fill="#386377"/>
+<text x="120" y="677" font-size="30" font-weight="700" fill="#fffdf7">〇〇駅 ランチ 個室</text>
+<rect x="80" y="712" width="560" height="64" rx="32" fill="#386377"/>
+<text x="120" y="755" font-size="30" font-weight="700" fill="#fffdf7">美容室 子連れ OK</text>
+<rect x="80" y="790" width="560" height="64" rx="32" fill="#386377"/>
+<text x="120" y="833" font-size="30" font-weight="700" fill="#fffdf7">ネイル 当日予約</text>
+<text x="360" y="944" text-anchor="middle" font-size="30" font-weight="700" fill="#272923">場面や条件の言葉で探している</text>
+</svg>

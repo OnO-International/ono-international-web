@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1000" role="img" aria-label="検索ワードを洗い出す4ステップ：1 お店の材料を書き出す、2 AIに候補を出してもらう、3 自分で検索して確かめる、4 言葉の整理表にまとめる" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="720" height="1000" rx="32" fill="#f7f4ec"/>
+<text x="360" y="80" text-anchor="middle" font-size="38" font-weight="800" fill="#272923">検索ワードを洗い出す4ステップ</text>
+<rect x="40" y="120" width="640" height="170" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<circle cx="112" cy="205" r="40" fill="#386377"/>
+<text x="112" y="220" text-anchor="middle" font-size="42" font-weight="800" fill="#fffdf7">1</text>
+<text x="180" y="196" font-size="35" font-weight="800" fill="#272923">お店の材料を書き出す</text>
+<text x="180" y="244" font-size="29" fill="#64665d">事実だけを箇条書きに</text>
+<path d="M360 298 v22 m-15 -12 l15 15 l15 -15" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="330" width="640" height="170" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<circle cx="112" cy="415" r="40" fill="#386377"/>
+<text x="112" y="430" text-anchor="middle" font-size="42" font-weight="800" fill="#fffdf7">2</text>
+<text x="180" y="406" font-size="35" font-weight="800" fill="#272923">AIに候補を出してもらう</text>
+<text x="180" y="454" font-size="29" fill="#64665d">4種類に分けて各5個</text>
+<path d="M360 508 v22 m-15 -12 l15 15 l15 -15" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="540" width="640" height="170" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<circle cx="112" cy="625" r="40" fill="#386377"/>
+<text x="112" y="640" text-anchor="middle" font-size="42" font-weight="800" fill="#fffdf7">3</text>
+<text x="180" y="616" font-size="35" font-weight="800" fill="#272923">自分で検索して確かめる</text>
+<text x="180" y="664" font-size="29" fill="#64665d">スマホで5つほど試す</text>
+<path d="M360 718 v22 m-15 -12 l15 15 l15 -15" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="750" width="640" height="170" rx="26" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+<circle cx="112" cy="835" r="40" fill="#dd7c43"/>
+<text x="112" y="850" text-anchor="middle" font-size="42" font-weight="800" fill="#fffdf7">4</text>
+<text x="180" y="826" font-size="35" font-weight="800" fill="#272923">言葉の整理表にまとめる</text>
+<text x="180" y="874" font-size="29" fill="#64665d">書いていない言葉に印</text>
+</svg>

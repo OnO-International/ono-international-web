@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1180" role="img" aria-label="言葉を入れる場所のチェックリスト：Googleマップの説明文、メニュー・サービスの説明、ホームページの見出し、ページタイトル、よくある質問、Googleマップの投稿、Instagramのプロフィール。店名には付け足さず、看板どおりの名前のままにする" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="720" height="1180" rx="32" fill="#f7f4ec"/>
+<text x="360" y="80" text-anchor="middle" font-size="38" font-weight="800" fill="#272923">言葉を入れる場所チェック</text>
+<rect x="40" y="120" width="640" height="740" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<rect x="80" y="164" width="50" height="50" rx="10" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+<path d="M92 190 l12 12 l20 -24" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156" y="201" font-size="31" font-weight="700" fill="#272923">Googleマップの説明文</text>
+<line x1="80" y1="246" x2="640" y2="246" stroke="#ece8db" stroke-width="3"/>
+<rect x="80" y="264" width="50" height="50" rx="10" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+<path d="M92 290 l12 12 l20 -24" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156" y="301" font-size="31" font-weight="700" fill="#272923">メニュー・サービスの説明</text>
+<line x1="80" y1="346" x2="640" y2="346" stroke="#ece8db" stroke-width="3"/>
+<rect x="80" y="364" width="50" height="50" rx="10" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+<path d="M92 390 l12 12 l20 -24" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156" y="401" font-size="31" font-weight="700" fill="#272923">ホームページの見出し</text>
+<line x1="80" y1="446" x2="640" y2="446" stroke="#ece8db" stroke-width="3"/>
+<rect x="80" y="464" width="50" height="50" rx="10" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+<path d="M92 490 l12 12 l20 -24" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156" y="501" font-size="31" font-weight="700" fill="#272923">ページタイトル</text>
+<line x1="80" y1="546" x2="640" y2="546" stroke="#ece8db" stroke-width="3"/>
+<rect x="80" y="564" width="50" height="50" rx="10" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+<path d="M92 590 l12 12 l20 -24" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156" y="601" font-size="31" font-weight="700" fill="#272923">よくある質問（FAQ）</text>
+<line x1="80" y1="646" x2="640" y2="646" stroke="#ece8db" stroke-width="3"/>
+<rect x="80" y="664" width="50" height="50" rx="10" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+<path d="M92 690 l12 12 l20 -24" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156" y="701" font-size="31" font-weight="700" fill="#272923">Googleマップの投稿</text>
+<line x1="80" y1="746" x2="640" y2="746" stroke="#ece8db" stroke-width="3"/>
+<rect x="80" y="764" width="50" height="50" rx="10" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+<path d="M92 790 l12 12 l20 -24" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156" y="801" font-size="31" font-weight="700" fill="#272923">Instagramのプロフィール</text>
+<rect x="40" y="900" width="640" height="200" rx="26" fill="#ece8db" stroke="#dd7c43" stroke-width="4"/>
+<circle cx="110" cy="1000" r="36" fill="#dd7c43"/>
+<path d="M110 978 v28" stroke="#fffdf7" stroke-width="8" stroke-linecap="round"/><circle cx="110" cy="1020" r="5" fill="#fffdf7"/>
+<text x="172" y="984" font-size="35" font-weight="800" fill="#272923">店名には付け足さない</text>
+<text x="172" y="1034" font-size="29" fill="#64665d">看板どおりの名前のままに</text>
+<text x="360" y="1148" text-anchor="middle" font-size="29" fill="#64665d">自然な文章の中に入れるのがコツ</text>
+</svg>

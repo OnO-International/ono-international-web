@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="スマートフォンの検索窓から言葉のカードが並び、虫めがねと地図ピンを通ってお店の建物につながっているイラスト">
+  <rect width="1200" height="630" fill="#f7f4ec"/>
+  <circle cx="1080" cy="100" r="200" fill="#ece8db"/>
+  <circle cx="110" cy="560" r="150" fill="#ece8db"/>
+  <path d="M0 480 C 260 430, 430 530, 700 480 S 1050 440, 1200 490 L1200 630 L0 630 Z" fill="#386377" opacity="0.08"/>
+  <!-- phone -->
+  <rect x="120" y="70" width="290" height="500" rx="38" fill="#272923"/>
+  <rect x="136" y="92" width="258" height="456" rx="26" fill="#fffdf7"/>
+  <rect x="220" y="102" width="90" height="10" rx="5" fill="#cecec0"/>
+  <!-- search bar -->
+  <rect x="158" y="136" width="214" height="52" rx="26" fill="#ece8db" stroke="#386377" stroke-width="3"/>
+  <circle cx="188" cy="160" r="10" fill="none" stroke="#386377" stroke-width="4"/>
+  <path d="M195 167 l9 9" stroke="#386377" stroke-width="4" stroke-linecap="round"/>
+  <rect x="214" y="154" width="120" height="12" rx="6" fill="#64665d" opacity="0.5"/>
+  <!-- word chips in phone -->
+  <rect x="158" y="214" width="120" height="44" rx="22" fill="#386377"/>
+  <rect x="178" y="230" width="80" height="12" rx="6" fill="#fffdf7"/>
+  <rect x="288" y="214" width="84" height="44" rx="22" fill="#dd7c43"/>
+  <rect x="304" y="230" width="52" height="12" rx="6" fill="#fffdf7"/>
+  <rect x="158" y="270" width="96" height="44" rx="22" fill="#fffdf7" stroke="#386377" stroke-width="3"/>
+  <rect x="176" y="286" width="60" height="12" rx="6" fill="#386377" opacity="0.6"/>
+  <rect x="264" y="270" width="108" height="44" rx="22" fill="#fffdf7" stroke="#dd7c43" stroke-width="3"/>
+  <rect x="282" y="286" width="72" height="12" rx="6" fill="#dd7c43" opacity="0.7"/>
+  <!-- result list -->
+  <rect x="158" y="340" width="214" height="80" rx="16" fill="#ece8db"/>
+  <path d="M190 356 c-14 0 -24 10 -24 23 c0 18 24 38 24 38 s24 -20 24 -38 c0 -13 -10 -23 -24 -23 z" fill="#dd7c43"/>
+  <circle cx="190" cy="379" r="8" fill="#ece8db"/>
+  <rect x="228" y="362" width="120" height="12" rx="6" fill="#272923" opacity="0.6"/>
+  <rect x="228" y="386" width="90" height="10" rx="5" fill="#cecec0"/>
+  <rect x="158" y="434" width="214" height="80" rx="16" fill="#ece8db" opacity="0.6"/>
+  <rect x="178" y="458" width="150" height="12" rx="6" fill="#cecec0"/>
+  <rect x="178" y="482" width="110" height="10" rx="5" fill="#cecec0"/>
+  <!-- floating word cards -->
+  <rect x="470" y="120" width="170" height="60" rx="30" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+  <rect x="496" y="144" width="118" height="12" rx="6" fill="#386377" opacity="0.6"/>
+  <rect x="520" y="210" width="140" height="60" rx="30" fill="#386377"/>
+  <rect x="546" y="234" width="88" height="12" rx="6" fill="#fffdf7"/>
+  <rect x="460" y="300" width="160" height="60" rx="30" fill="#fffdf7" stroke="#dd7c43" stroke-width="3"/>
+  <rect x="486" y="324" width="108" height="12" rx="6" fill="#dd7c43" opacity="0.7"/>
+  <!-- magnifier -->
+  <circle cx="740" cy="250" r="70" fill="#fffdf7" stroke="#386377" stroke-width="14"/>
+  <circle cx="740" cy="250" r="40" fill="#ece8db"/>
+  <path d="M790 302 l52 52" stroke="#386377" stroke-width="22" stroke-linecap="round"/>
+  <!-- dotted path to shop -->
+  <path d="M640 400 C 720 470, 820 470, 880 420" fill="none" stroke="#386377" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 16"/>
+  <!-- shop -->
+  <rect x="880" y="300" width="230" height="200" rx="10" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+  <path d="M862 300 L 1128 300 L 1110 250 L 880 250 Z" fill="#dd7c43"/>
+  <path d="M880 300 q 23 26 46 0 q 23 26 46 0 q 23 26 46 0 q 23 26 46 0 q 23 26 46 0" fill="#fffdf7" stroke="#dd7c43" stroke-width="4"/>
+  <rect x="910" y="360" width="70" height="140" rx="6" fill="#386377"/>
+  <circle cx="966" cy="430" r="5" fill="#fffdf7"/>
+  <rect x="1004" y="360" width="80" height="70" rx="6" fill="#ece8db" stroke="#cecec0" stroke-width="3"/>
+  <!-- pin above shop -->
+  <path d="M995 90 c-38 0 -66 28 -66 64 c0 48 66 106 66 106 s66 -58 66 -106 c0 -36 -28 -64 -66 -64 z" fill="#dd7c43"/>
+  <circle cx="995" cy="154" r="24" fill="#fffdf7"/>
+</svg>

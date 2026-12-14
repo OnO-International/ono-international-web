@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1040" role="img" aria-label="言葉の整理表の例：何の店か（和食ランチ・定食）、場面（仕事帰り 一人・家族 週末）、条件（個室・子ども椅子）、場所（〇〇駅 近く・〇〇駅 和食）の4つに分け、お店の情報に書いてある言葉には丸、まだ書いていない言葉には三角の印を付ける" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="720" height="1040" rx="32" fill="#f7f4ec"/>
+<text x="360" y="80" text-anchor="middle" font-size="38" font-weight="800" fill="#272923">言葉の整理表の例</text>
+<rect x="40" y="120" width="640" height="640" rx="24" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<path d="M40 144 a24 24 0 0 1 24 -24 h592 a24 24 0 0 1 24 24 v46 h-640 z" fill="#386377"/>
+<text x="120" y="167" text-anchor="middle" font-size="29" font-weight="700" fill="#fffdf7">種類</text>
+<text x="370" y="167" text-anchor="middle" font-size="29" font-weight="700" fill="#fffdf7">お客様の言葉</text>
+<text x="620" y="167" text-anchor="middle" font-size="29" font-weight="700" fill="#fffdf7">印</text>
+<text x="120" y="270" text-anchor="middle" font-size="30" font-weight="800" fill="#272923">何の店か</text>
+<text x="230" y="235" font-size="30" fill="#272923">和食ランチ</text>
+<circle cx="620" cy="225" r="18" fill="none" stroke="#386377" stroke-width="6"/>
+<text x="230" y="305" font-size="30" fill="#272923">定食</text>
+<circle cx="620" cy="295" r="18" fill="none" stroke="#386377" stroke-width="6"/>
+<line x1="40" y1="330" x2="680" y2="330" stroke="#cecec0" stroke-width="2"/>
+<rect x="42" y="330" width="636" height="140" fill="#ece8db" opacity="0.6"/>
+<text x="120" y="410" text-anchor="middle" font-size="30" font-weight="800" fill="#272923">場面</text>
+<text x="230" y="375" font-size="30" fill="#272923">仕事帰り 一人</text>
+<path d="M620 346 L640 380 L600 380 Z" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linejoin="round"/>
+<text x="230" y="445" font-size="30" fill="#272923">家族 週末</text>
+<path d="M620 416 L640 450 L600 450 Z" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linejoin="round"/>
+<line x1="40" y1="470" x2="680" y2="470" stroke="#cecec0" stroke-width="2"/>
+<text x="120" y="550" text-anchor="middle" font-size="30" font-weight="800" fill="#272923">条件</text>
+<text x="230" y="515" font-size="30" fill="#272923">個室</text>
+<circle cx="620" cy="505" r="18" fill="none" stroke="#386377" stroke-width="6"/>
+<text x="230" y="585" font-size="30" fill="#272923">子ども椅子</text>
+<path d="M620 556 L640 590 L600 590 Z" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linejoin="round"/>
+<line x1="40" y1="610" x2="680" y2="610" stroke="#cecec0" stroke-width="2"/>
+<rect x="42" y="610" width="636" height="140" fill="#ece8db" opacity="0.6"/>
+<text x="120" y="690" text-anchor="middle" font-size="30" font-weight="800" fill="#272923">場所</text>
+<text x="230" y="655" font-size="30" fill="#272923">〇〇駅 近く</text>
+<circle cx="620" cy="645" r="18" fill="none" stroke="#386377" stroke-width="6"/>
+<text x="230" y="725" font-size="30" fill="#272923">〇〇駅 和食</text>
+<path d="M620 696 L640 730 L600 730 Z" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linejoin="round"/>
+<line x1="200" y1="190" x2="200" y2="750" stroke="#cecec0" stroke-width="2"/><line x1="560" y1="190" x2="560" y2="750" stroke="#cecec0" stroke-width="2"/>
+<circle cx="80" cy="815" r="18" fill="none" stroke="#386377" stroke-width="6"/>
+<text x="118" y="826" font-size="29" fill="#64665d">お店の情報に書いてある</text>
+<path d="M80 861 L100 895 L60 895 Z" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linejoin="round"/>
+<text x="118" y="891" font-size="29" fill="#64665d">まだ書いていない</text>
+<rect x="40" y="932" width="640" height="76" rx="38" fill="#dd7c43"/>
+<text x="360" y="981" text-anchor="middle" font-size="30" font-weight="800" fill="#fffdf7">△の言葉を紹介文に足していく</text>
+</svg>

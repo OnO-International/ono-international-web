@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 980" role="img" aria-label="ギフト案内の比較：よくある案内は「ギフトも承ります」のひと言だけで、価格も締め切りも分からない。おすすめの案内は「予算 〇〇円から」「包装・のし 対応します」「受付 12月〇日まで」「受け取り 店頭のみ」のように、決めるための情報を先に見せる" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="720" height="980" rx="32" fill="#f7f4ec"/>
+<text x="360" y="80" text-anchor="middle" font-size="38" font-weight="800" fill="#272923">ギフト案内の書き方</text>
+<rect x="40" y="120" width="640" height="230" rx="26" fill="#ece8db" stroke="#cecec0" stroke-width="3"/>
+<text x="80" y="182" font-size="35" font-weight="800" fill="#64665d">よくある案内</text>
+<rect x="80" y="214" width="560" height="64" rx="32" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<text x="120" y="257" font-size="30" fill="#64665d">ギフトも承ります</text>
+<text x="80" y="320" font-size="29" fill="#64665d">価格も締め切りも分からない</text>
+<path d="M360 368 v40 m-22 -20 l22 22 l22 -22" fill="none" stroke="#dd7c43" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="430" width="640" height="420" rx="26" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+<text x="80" y="492" font-size="35" font-weight="800" fill="#386377">おすすめの案内</text>
+<rect x="80" y="524" width="560" height="64" rx="32" fill="#386377"/>
+<text x="120" y="567" font-size="30" font-weight="700" fill="#fffdf7">予算：〇〇円から</text>
+<rect x="80" y="602" width="560" height="64" rx="32" fill="#386377"/>
+<text x="120" y="645" font-size="30" font-weight="700" fill="#fffdf7">包装・のし：対応します</text>
+<rect x="80" y="680" width="560" height="64" rx="32" fill="#386377"/>
+<text x="120" y="723" font-size="30" font-weight="700" fill="#fffdf7">受付：12月〇日まで</text>
+<rect x="80" y="758" width="560" height="64" rx="32" fill="#386377"/>
+<text x="120" y="801" font-size="30" font-weight="700" fill="#fffdf7">受け取り：店頭のみ</text>
+<text x="360" y="920" text-anchor="middle" font-size="30" font-weight="700" fill="#272923">決めるための情報を先に見せる</text>
+</svg>

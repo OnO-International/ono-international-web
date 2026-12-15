@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 960" role="img" aria-label="ギフト案内で伝える5項目のチェックリスト：何を贈れるか（商品・セット・チケット）、価格の目安（〇〇円からなど）、包装・のし（対応の有無と料金）、受け取りと日持ち（店頭か配送か）、受付の締め切り（何日まで予約できるか）" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="720" height="960" rx="32" fill="#f7f4ec"/>
+<text x="360" y="80" text-anchor="middle" font-size="38" font-weight="800" fill="#272923">ギフト案内で伝える5項目</text>
+<rect x="40" y="120" width="640" height="140" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<rect x="72" y="162" width="56" height="56" rx="12" fill="#ece8db" stroke="#386377" stroke-width="4"/>
+<path d="M84 190 l12 12 l22 -24" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156" y="180" font-size="35" font-weight="800" fill="#272923">何を贈れるか</text>
+<text x="156" y="228" font-size="29" fill="#64665d">商品・セット・チケット</text>
+<rect x="40" y="280" width="640" height="140" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<rect x="72" y="322" width="56" height="56" rx="12" fill="#ece8db" stroke="#386377" stroke-width="4"/>
+<path d="M84 350 l12 12 l22 -24" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156" y="340" font-size="35" font-weight="800" fill="#272923">価格の目安</text>
+<text x="156" y="388" font-size="29" fill="#64665d">「〇〇円から」など</text>
+<rect x="40" y="440" width="640" height="140" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<rect x="72" y="482" width="56" height="56" rx="12" fill="#ece8db" stroke="#386377" stroke-width="4"/>
+<path d="M84 510 l12 12 l22 -24" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156" y="500" font-size="35" font-weight="800" fill="#272923">包装・のし</text>
+<text x="156" y="548" font-size="29" fill="#64665d">対応の有無と料金</text>
+<rect x="40" y="600" width="640" height="140" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<rect x="72" y="642" width="56" height="56" rx="12" fill="#ece8db" stroke="#386377" stroke-width="4"/>
+<path d="M84 670 l12 12 l22 -24" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156" y="660" font-size="35" font-weight="800" fill="#272923">受け取りと日持ち</text>
+<text x="156" y="708" font-size="29" fill="#64665d">店頭か配送か</text>
+<rect x="40" y="760" width="640" height="140" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<rect x="72" y="802" width="56" height="56" rx="12" fill="#ece8db" stroke="#386377" stroke-width="4"/>
+<path d="M84 830 l12 12 l22 -24" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156" y="820" font-size="35" font-weight="800" fill="#272923">受付の締め切り</text>
+<text x="156" y="868" font-size="29" fill="#64665d">何日まで予約できるか</text>
+</svg>

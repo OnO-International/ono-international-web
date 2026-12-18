@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="縦型の動画を映すスマートフォンの画面下に字幕の帯が並び、横では音声の波形と長い文字の線がAIで短い字幕の線に整えられていく様子のイラスト">
+  <rect width="1200" height="630" fill="#f7f4ec"/>
+  <circle cx="1090" cy="100" r="180" fill="#ece8db"/>
+  <circle cx="110" cy="560" r="170" fill="#ece8db"/>
+  <path d="M0 520 C 260 470, 470 570, 750 515 S 1060 480, 1200 525 L1200 630 L0 630 Z" fill="#386377" opacity="0.08"/>
+  <!-- phone -->
+  <g transform="rotate(-5 330 320)">
+    <rect x="200" y="50" width="270" height="530" rx="40" fill="#272923"/>
+    <rect x="216" y="72" width="238" height="486" rx="28" fill="#386377"/>
+    <rect x="300" y="84" width="70" height="12" rx="6" fill="#272923"/>
+    <!-- video scene: counter and bowl with steam -->
+    <rect x="216" y="330" width="238" height="228" fill="#272923" opacity="0.25"/>
+    <circle cx="300" cy="200" r="40" fill="#ece8db"/>
+    <path d="M232 330 q0 -90 68 -90 q68 0 68 90 z" fill="#ece8db"/>
+    <path d="M360 300 h80 a40 34 0 0 1 -80 0 z" fill="#fffdf7"/>
+    <path d="M356 300 h88" stroke="#dd7c43" stroke-width="8" stroke-linecap="round"/>
+    <path d="M384 282 q-10 -14 0 -28 q10 -14 0 -28 M410 282 q-10 -14 0 -28 q10 -14 0 -28" fill="none" stroke="#fffdf7" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+    <!-- captions -->
+    <rect x="238" y="420" width="194" height="40" rx="10" fill="#272923" opacity="0.85"/>
+    <rect x="256" y="434" width="158" height="12" rx="6" fill="#fffdf7"/>
+    <rect x="252" y="470" width="166" height="40" rx="10" fill="#272923" opacity="0.85"/>
+    <rect x="270" y="484" width="96" height="12" rx="6" fill="#fffdf7"/>
+    <rect x="374" y="484" width="26" height="12" rx="6" fill="#dd7c43"/>
+    <!-- play mark -->
+    <circle cx="420" cy="118" r="18" fill="#fffdf7" opacity="0.9"/>
+    <path d="M414 108 l16 10 l-16 10 z" fill="#386377"/>
+  </g>
+  <!-- sound wave from phone -->
+  <g stroke="#386377" stroke-width="10" stroke-linecap="round">
+    <path d="M540 270 v60"/><path d="M566 245 v110"/><path d="M592 280 v40"/><path d="M618 230 v140"/><path d="M644 265 v70"/>
+  </g>
+  <!-- raw long text card -->
+  <rect x="700" y="120" width="400" height="170" rx="24" fill="#ece8db" stroke="#cecec0" stroke-width="4"/>
+  <rect x="732" y="152" width="336" height="16" rx="8" fill="#64665d" opacity="0.6"/>
+  <rect x="732" y="184" width="300" height="16" rx="8" fill="#64665d" opacity="0.6"/>
+  <rect x="732" y="216" width="330" height="16" rx="8" fill="#64665d" opacity="0.6"/>
+  <rect x="732" y="248" width="220" height="16" rx="8" fill="#64665d" opacity="0.6"/>
+  <!-- arrow down -->
+  <path d="M900 310 v52 m-24 -24 l24 26 l24 -26" fill="none" stroke="#dd7c43" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- tidy caption card -->
+  <rect x="700" y="384" width="400" height="190" rx="24" fill="#fffdf7" stroke="#386377" stroke-width="5"/>
+  <g>
+    <circle cx="744" cy="428" r="14" fill="#dd7c43"/><rect x="772" y="418" width="200" height="20" rx="10" fill="#272923" opacity="0.8"/>
+    <circle cx="744" cy="480" r="14" fill="#dd7c43"/><rect x="772" y="470" width="250" height="20" rx="10" fill="#272923" opacity="0.8"/>
+    <circle cx="744" cy="532" r="14" fill="#dd7c43"/><rect x="772" y="522" width="150" height="20" rx="10" fill="#272923" opacity="0.8"/>
+  </g>
+  <!-- AI sparkles -->
+  <path d="M1000 330 q8 -34 16 0 q34 8 0 16 q-8 34 -16 0 q-34 -8 0 -16 z" fill="#dd7c43"/>
+  <path d="M1080 340 q5 -20 10 0 q20 5 0 10 q-5 20 -10 0 q-20 -5 0 -10 z" fill="#386377"/>
+  <path d="M560 120 q6 -26 12 0 q26 6 0 12 q-6 26 -12 0 q-26 -6 0 -12 z" fill="#dd7c43" opacity="0.8"/>
+</svg>

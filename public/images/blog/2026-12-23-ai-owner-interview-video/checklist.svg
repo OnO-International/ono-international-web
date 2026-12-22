@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 790" role="img" aria-label="撮影前のチェックリスト：質問は5つまでに絞った、答えを一度声に出して試した、聞き手役を決めた、静かな時間帯を選んだ、顔に光が当たる位置にした、映る人に使い道を伝えて了承を得た、映り込みに個人情報がない" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif"><rect width="720" height="790" rx="32" fill="#f7f4ec"/><text x="360" y="76" text-anchor="middle" font-size="40" font-weight="800" fill="#272923">撮影前のチェックリスト</text><rect x="40" y="116" width="640" height="640" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<rect x="64" y="170" width="36" height="36" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M72 188 l8 8 l14 -16" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="120" y="200" font-size="30" fill="#272923">質問は5つまでに絞った</text>
+<line x1="64" y1="234" x2="656" y2="234" stroke="#ece8db" stroke-width="3"/>
+<rect x="64" y="250" width="36" height="36" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M72 268 l8 8 l14 -16" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="120" y="280" font-size="30" fill="#272923">答えを一度声に出して試した</text>
+<line x1="64" y1="314" x2="656" y2="314" stroke="#ece8db" stroke-width="3"/>
+<rect x="64" y="330" width="36" height="36" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M72 348 l8 8 l14 -16" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="120" y="360" font-size="30" fill="#272923">聞き手役を決めた</text>
+<line x1="64" y1="394" x2="656" y2="394" stroke="#ece8db" stroke-width="3"/>
+<rect x="64" y="410" width="36" height="36" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M72 428 l8 8 l14 -16" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="120" y="440" font-size="30" fill="#272923">静かな時間帯を選んだ</text>
+<line x1="64" y1="474" x2="656" y2="474" stroke="#ece8db" stroke-width="3"/>
+<rect x="64" y="490" width="36" height="36" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M72 508 l8 8 l14 -16" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="120" y="520" font-size="30" fill="#272923">顔に光が当たる位置にした</text>
+<line x1="64" y1="554" x2="656" y2="554" stroke="#ece8db" stroke-width="3"/>
+<rect x="64" y="570" width="36" height="36" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M72 588 l8 8 l14 -16" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="120" y="600" font-size="30" fill="#272923">映る人に使い道を伝えて了承を得た</text>
+<line x1="64" y1="634" x2="656" y2="634" stroke="#ece8db" stroke-width="3"/>
+<rect x="64" y="650" width="36" height="36" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M72 668 l8 8 l14 -16" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="120" y="680" font-size="30" fill="#272923">映り込みに個人情報がない</text>
+</svg>

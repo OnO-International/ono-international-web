@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 756" role="img" aria-label="見比べのチェックリスト：比べるお店を3店に絞った、6つの項目で表を作った、感想ではなく事実を書いた、AIには店名を伏せて渡した、AIの答えをスタッフと確かめた、直すことを1つだけ決めた、文章や写真を写していない" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif"><rect width="720" height="756" rx="32" fill="#f7f4ec"/><text x="360" y="76" text-anchor="middle" font-size="40" font-weight="800" fill="#272923">見比べのチェックリスト</text><rect x="40" y="116" width="640" height="600" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<rect x="64" y="152" width="36" height="36" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M72 170 l8 8 l14 -16" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="120" y="182" font-size="30" fill="#272923">比べるお店を3店に絞った</text>
+<line x1="64" y1="210" x2="656" y2="210" stroke="#ece8db" stroke-width="3"/>
+<rect x="64" y="232" width="36" height="36" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M72 250 l8 8 l14 -16" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="120" y="262" font-size="30" fill="#272923">6つの項目で表を作った</text>
+<line x1="64" y1="290" x2="656" y2="290" stroke="#ece8db" stroke-width="3"/>
+<rect x="64" y="312" width="36" height="36" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M72 330 l8 8 l14 -16" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="120" y="342" font-size="30" fill="#272923">感想ではなく事実を書いた</text>
+<line x1="64" y1="370" x2="656" y2="370" stroke="#ece8db" stroke-width="3"/>
+<rect x="64" y="392" width="36" height="36" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M72 410 l8 8 l14 -16" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="120" y="422" font-size="30" fill="#272923">AIには店名を伏せて渡した</text>
+<line x1="64" y1="450" x2="656" y2="450" stroke="#ece8db" stroke-width="3"/>
+<rect x="64" y="472" width="36" height="36" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M72 490 l8 8 l14 -16" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="120" y="502" font-size="30" fill="#272923">AIの答えをスタッフと確かめた</text>
+<line x1="64" y1="530" x2="656" y2="530" stroke="#ece8db" stroke-width="3"/>
+<rect x="64" y="552" width="36" height="36" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M72 570 l8 8 l14 -16" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="120" y="582" font-size="30" fill="#272923">直すことを1つだけ決めた</text>
+<line x1="64" y1="610" x2="656" y2="610" stroke="#ece8db" stroke-width="3"/>
+<rect x="64" y="632" width="36" height="36" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M72 650 l8 8 l14 -16" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="120" y="662" font-size="30" fill="#272923">文章や写真を写していない</text>
+</svg>

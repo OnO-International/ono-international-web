@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 860" role="img" aria-label="照らし合わせる8項目のチェックリスト：店名の表記、住所と地図のピン、電話番号、営業時間（ラストオーダー含む）、定休日と年末年始、メニューと料金、予約方法とリンク先、1枚目の写真。営業時間と定休日・年末年始は特に注意" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif"><rect width="720" height="860" rx="32" fill="#f7f4ec"/><text x="360" y="76" text-anchor="middle" font-size="40" font-weight="800" fill="#272923">照らし合わせる8項目</text><rect x="40" y="110" width="640" height="660" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<rect x="80" y="146" width="38" height="38" rx="9" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M88 165 l8 8 l14 -16" fill="none" stroke="#386377" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="140" y="176" font-size="31" font-weight="700" fill="#272923">店名の表記</text>
+<path d="M80 207 H640" stroke="#ece8db" stroke-width="3"/>
+<rect x="80" y="226" width="38" height="38" rx="9" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M88 245 l8 8 l14 -16" fill="none" stroke="#386377" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="140" y="256" font-size="31" font-weight="700" fill="#272923">住所と地図のピン</text>
+<path d="M80 287 H640" stroke="#ece8db" stroke-width="3"/>
+<rect x="80" y="306" width="38" height="38" rx="9" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M88 325 l8 8 l14 -16" fill="none" stroke="#386377" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="140" y="336" font-size="31" font-weight="700" fill="#272923">電話番号</text>
+<path d="M80 367 H640" stroke="#ece8db" stroke-width="3"/>
+<rect x="56" y="368" width="608" height="74" rx="16" fill="#dd7c43" fill-opacity="0.14"/>
+<rect x="80" y="386" width="38" height="38" rx="9" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M88 405 l8 8 l14 -16" fill="none" stroke="#386377" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="140" y="416" font-size="31" font-weight="700" fill="#272923">営業時間（LO含む）</text>
+<rect x="530" y="384" width="116" height="42" rx="21" fill="#dd7c43"/><text x="588" y="415" text-anchor="middle" font-size="29" font-weight="800" fill="#fffdf7">要注意</text>
+<path d="M80 447 H640" stroke="#ece8db" stroke-width="3"/>
+<rect x="56" y="448" width="608" height="74" rx="16" fill="#dd7c43" fill-opacity="0.14"/>
+<rect x="80" y="466" width="38" height="38" rx="9" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M88 485 l8 8 l14 -16" fill="none" stroke="#386377" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="140" y="496" font-size="31" font-weight="700" fill="#272923">定休日と年末年始</text>
+<rect x="530" y="464" width="116" height="42" rx="21" fill="#dd7c43"/><text x="588" y="495" text-anchor="middle" font-size="29" font-weight="800" fill="#fffdf7">要注意</text>
+<path d="M80 527 H640" stroke="#ece8db" stroke-width="3"/>
+<rect x="80" y="546" width="38" height="38" rx="9" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M88 565 l8 8 l14 -16" fill="none" stroke="#386377" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="140" y="576" font-size="31" font-weight="700" fill="#272923">メニューと料金</text>
+<path d="M80 607 H640" stroke="#ece8db" stroke-width="3"/>
+<rect x="80" y="626" width="38" height="38" rx="9" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M88 645 l8 8 l14 -16" fill="none" stroke="#386377" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="140" y="656" font-size="31" font-weight="700" fill="#272923">予約方法とリンク先</text>
+<path d="M80 687 H640" stroke="#ece8db" stroke-width="3"/>
+<rect x="80" y="706" width="38" height="38" rx="9" fill="#fffdf7" stroke="#386377" stroke-width="4"/><path d="M88 725 l8 8 l14 -16" fill="none" stroke="#386377" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="140" y="736" font-size="31" font-weight="700" fill="#272923">1枚目の写真</text>
+<text x="360" y="822" text-anchor="middle" font-size="29" fill="#64665d">年末年始は営業日のズレが起きやすい</text></svg>

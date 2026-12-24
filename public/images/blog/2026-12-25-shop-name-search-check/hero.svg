@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="虫めがねで検索結果を確かめ、古い情報に印をつけて正しい情報にそろえるイラスト">
+  <rect width="1200" height="630" fill="#f7f4ec"/>
+  <circle cx="1080" cy="100" r="180" fill="#ece8db"/>
+  <circle cx="110" cy="560" r="150" fill="#ece8db"/>
+  <path d="M0 480 C 260 430, 430 530, 700 480 S 1050 440, 1200 490 L1200 630 L0 630 Z" fill="#386377" opacity="0.08"/>
+  <!-- phone with search results -->
+  <rect x="130" y="60" width="320" height="520" rx="40" fill="#272923"/>
+  <rect x="146" y="82" width="288" height="476" rx="28" fill="#fffdf7"/>
+  <rect x="245" y="92" width="90" height="10" rx="5" fill="#cecec0"/>
+  <!-- search bar -->
+  <rect x="170" y="124" width="240" height="44" rx="22" fill="#ece8db"/>
+  <circle cx="196" cy="146" r="9" fill="none" stroke="#386377" stroke-width="4"/>
+  <path d="M203 153 l8 8" stroke="#386377" stroke-width="4" stroke-linecap="round"/>
+  <rect x="222" y="140" width="120" height="12" rx="6" fill="#cecec0"/>
+  <!-- result cards -->
+  <rect x="170" y="190" width="240" height="96" rx="16" fill="#f7f4ec" stroke="#cecec0" stroke-width="2"/>
+  <rect x="188" y="208" width="44" height="44" rx="10" fill="#386377" opacity="0.8"/>
+  <rect x="246" y="212" width="140" height="12" rx="6" fill="#272923" opacity="0.7"/>
+  <rect x="246" y="236" width="110" height="10" rx="5" fill="#cecec0"/>
+  <rect x="246" y="256" width="130" height="10" rx="5" fill="#cecec0"/>
+  <rect x="170" y="302" width="240" height="96" rx="16" fill="#fffdf7" stroke="#dd7c43" stroke-width="4"/>
+  <rect x="188" y="320" width="44" height="44" rx="10" fill="#cecec0"/>
+  <rect x="246" y="324" width="140" height="12" rx="6" fill="#272923" opacity="0.7"/>
+  <rect x="246" y="348" width="110" height="10" rx="5" fill="#dd7c43" opacity="0.6"/>
+  <rect x="246" y="368" width="130" height="10" rx="5" fill="#cecec0"/>
+  <rect x="170" y="414" width="240" height="96" rx="16" fill="#f7f4ec" stroke="#cecec0" stroke-width="2"/>
+  <rect x="188" y="432" width="44" height="44" rx="10" fill="#386377" opacity="0.5"/>
+  <rect x="246" y="436" width="140" height="12" rx="6" fill="#272923" opacity="0.7"/>
+  <rect x="246" y="460" width="110" height="10" rx="5" fill="#cecec0"/>
+  <rect x="246" y="480" width="130" height="10" rx="5" fill="#cecec0"/>
+  <!-- magnifier over the orange card -->
+  <circle cx="350" cy="330" r="70" fill="#fffdf7" fill-opacity="0.55" stroke="#386377" stroke-width="16"/>
+  <path d="M402 382 L470 450" stroke="#386377" stroke-width="26" stroke-linecap="round"/>
+  <circle cx="324" cy="306" r="12" fill="#fffdf7" opacity="0.8"/>
+  <!-- warning badge -->
+  <circle cx="350" cy="330" r="26" fill="#dd7c43"/>
+  <rect x="346" y="314" width="8" height="20" rx="4" fill="#fffdf7"/>
+  <circle cx="350" cy="344" r="4.5" fill="#fffdf7"/>
+  <!-- arrow -->
+  <path d="M580 315 C 640 260, 700 260, 752 300" fill="none" stroke="#386377" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 16"/>
+  <path d="M740 282 L 760 304 L 732 312" fill="none" stroke="#386377" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- aligned cards: master memo + matching places -->
+  <rect x="790" y="130" width="300" height="370" rx="28" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+  <rect x="790" y="130" width="300" height="70" rx="28" fill="#386377"/>
+  <rect x="790" y="172" width="300" height="28" fill="#386377"/>
+  <rect x="822" y="156" width="130" height="16" rx="8" fill="#fffdf7" opacity="0.85"/>
+  <g>
+    <rect x="822" y="232" width="34" height="34" rx="9" fill="#386377"/>
+    <path d="M830 249 l7 7 l12 -14" fill="none" stroke="#fffdf7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="874" y="242" width="180" height="14" rx="7" fill="#cecec0"/>
+    <rect x="822" y="292" width="34" height="34" rx="9" fill="#386377"/>
+    <path d="M830 309 l7 7 l12 -14" fill="none" stroke="#fffdf7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="874" y="302" width="150" height="14" rx="7" fill="#cecec0"/>
+    <rect x="822" y="352" width="34" height="34" rx="9" fill="#dd7c43"/>
+    <path d="M830 369 l7 7 l12 -14" fill="none" stroke="#fffdf7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="874" y="362" width="170" height="14" rx="7" fill="#dd7c43" opacity="0.5"/>
+    <rect x="822" y="412" width="34" height="34" rx="9" fill="#386377"/>
+    <path d="M830 429 l7 7 l12 -14" fill="none" stroke="#fffdf7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="874" y="422" width="130" height="14" rx="7" fill="#cecec0"/>
+  </g>
+  <!-- map pin -->
+  <path d="M1090 470 c-26 0 -44 19 -44 43 c0 32 44 72 44 72 s44 -40 44 -72 c0 -24 -18 -43 -44 -43 z" fill="#dd7c43"/>
+  <circle cx="1090" cy="513" r="15" fill="#fffdf7"/>
+</svg>

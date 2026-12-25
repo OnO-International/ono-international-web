@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="お店の入口の小さな段差とスロープ、ベビーカーと車いすの形、メジャーと案内カードが並ぶ様子のイラスト">
+  <rect width="1200" height="630" fill="#f7f4ec"/>
+  <circle cx="1090" cy="90" r="170" fill="#ece8db"/>
+  <circle cx="90" cy="570" r="140" fill="#ece8db"/>
+  <path d="M0 500 C 260 460, 460 540, 720 500 S 1050 470, 1200 505 L1200 630 L0 630 Z" fill="#386377" opacity="0.08"/>
+  <!-- ground -->
+  <rect x="60" y="500" width="760" height="8" rx="4" fill="#cecec0"/>
+  <!-- storefront -->
+  <rect x="150" y="150" width="440" height="320" rx="10" fill="#fffdf7" stroke="#cecec0" stroke-width="4"/>
+  <path d="M130 150 L610 150 L590 100 L150 100 Z" fill="#386377"/>
+  <path d="M150 150 q30 34 60 0 q30 34 60 0 q30 34 60 0 q30 34 60 0 q30 34 60 0 q30 34 60 0 q30 34 60 0 q20 24 20 0" fill="#dd7c43"/>
+  <!-- window -->
+  <rect x="190" y="220" width="170" height="130" rx="12" fill="#ece8db"/>
+  <path d="M275 220 v130 M190 285 h170" stroke="#fffdf7" stroke-width="6"/>
+  <!-- door -->
+  <rect x="410" y="215" width="140" height="255" rx="8" fill="#386377" opacity="0.85"/>
+  <rect x="425" y="232" width="110" height="120" rx="6" fill="#fffdf7" opacity="0.35"/>
+  <circle cx="530" cy="370" r="7" fill="#fffdf7"/>
+  <!-- step and ramp -->
+  <rect x="390" y="470" width="180" height="30" fill="#ece8db" stroke="#cecec0" stroke-width="3"/>
+  <path d="M570 470 L700 500 L570 500 Z" fill="#dd7c43" opacity="0.85"/>
+  <!-- stroller -->
+  <g transform="translate(250 400)">
+    <path d="M0 0 a62 62 0 0 1 62 -62 v62 Z" fill="#dd7c43"/>
+    <rect x="-6" y="0" width="104" height="26" rx="10" fill="#386377"/>
+    <path d="M98 0 l26 -44 h18" fill="none" stroke="#272923" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="14" cy="50" r="18" fill="#fffdf7" stroke="#272923" stroke-width="7"/>
+    <circle cx="82" cy="50" r="18" fill="#fffdf7" stroke="#272923" stroke-width="7"/>
+  </g>
+  <!-- wheelchair -->
+  <g transform="translate(700 330)">
+    <circle cx="40" cy="-50" r="24" fill="#386377"/>
+    <path d="M30 -20 v70 h60 l20 60" fill="none" stroke="#386377" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="36" cy="110" r="52" fill="none" stroke="#272923" stroke-width="8"/>
+    <circle cx="36" cy="110" r="8" fill="#272923"/>
+    <circle cx="118" cy="152" r="12" fill="#272923"/>
+    <path d="M-4 30 v40" stroke="#272923" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <!-- info card with icons -->
+  <g transform="translate(900 150)">
+    <rect x="0" y="0" width="230" height="300" rx="26" fill="#fffdf7" stroke="#386377" stroke-width="5"/>
+    <rect x="30" y="34" width="44" height="44" rx="10" fill="#ece8db" stroke="#386377" stroke-width="4"/>
+    <path d="M40 56 l9 9 l16 -18" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="92" y="44" width="110" height="12" rx="6" fill="#272923" opacity="0.7"/>
+    <rect x="92" y="64" width="80" height="10" rx="5" fill="#cecec0"/>
+    <rect x="30" y="118" width="44" height="44" rx="10" fill="#ece8db" stroke="#386377" stroke-width="4"/>
+    <path d="M40 140 l9 9 l16 -18" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="92" y="128" width="110" height="12" rx="6" fill="#272923" opacity="0.7"/>
+    <rect x="92" y="148" width="80" height="10" rx="5" fill="#cecec0"/>
+    <rect x="30" y="202" width="44" height="44" rx="10" fill="#ece8db" stroke="#386377" stroke-width="4"/>
+    <path d="M40 224 l9 9 l16 -18" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="92" y="212" width="110" height="12" rx="6" fill="#272923" opacity="0.7"/>
+    <rect x="92" y="232" width="80" height="10" rx="5" fill="#cecec0"/>
+  </g>
+  <!-- tape measure -->
+  <g transform="translate(890 500)">
+    <rect x="0" y="-70" width="90" height="90" rx="22" fill="#dd7c43"/>
+    <circle cx="45" cy="-25" r="20" fill="#fffdf7" opacity="0.6"/>
+    <rect x="88" y="0" width="180" height="20" fill="#ece8db" stroke="#cecec0" stroke-width="2"/>
+    <path d="M110 0 v10 M130 0 v6 M150 0 v10 M170 0 v6 M190 0 v10 M210 0 v6 M230 0 v10 M250 0 v6" stroke="#64665d" stroke-width="3"/>
+  </g>
+  <!-- sparkles -->
+  <path d="M820 120 l8 22 l22 8 l-22 8 l-8 22 l-8 -22 l-22 -8 l22 -8 Z" fill="#dd7c43"/>
+  <path d="M110 230 l6 16 l16 6 l-16 6 l-6 16 l-6 -16 l-16 -6 l16 -6 Z" fill="#386377" opacity="0.6"/>
+</svg>

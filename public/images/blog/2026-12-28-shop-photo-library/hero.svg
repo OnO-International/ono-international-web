@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="スマートフォンから写真や動画のカードが色分けされたフォルダへ整理されて収まっていく様子のイラスト">
+  <rect width="1200" height="630" fill="#f7f4ec"/>
+  <circle cx="1100" cy="90" r="180" fill="#ece8db"/>
+  <circle cx="80" cy="560" r="150" fill="#ece8db"/>
+  <path d="M0 520 C 260 480, 480 560, 760 515 S 1060 490, 1200 520 L1200 630 L0 630 Z" fill="#386377" opacity="0.08"/>
+
+  <!-- smartphone -->
+  <rect x="140" y="95" width="250" height="450" rx="36" fill="#272923"/>
+  <rect x="160" y="125" width="210" height="390" rx="18" fill="#fffdf7"/>
+  <rect x="235" y="106" width="60" height="8" rx="4" fill="#64665d"/>
+  <!-- photo grid 3x4 -->
+  <g>
+    <rect x="174" y="142" width="56" height="56" rx="8" fill="#ece8db"/>
+    <circle cx="190" cy="160" r="7" fill="#dd7c43"/>
+    <path d="M178 192 l18 -18 l12 12 l8 -8 l12 14 Z" fill="#386377"/>
+    <rect x="237" y="142" width="56" height="56" rx="8" fill="#386377"/>
+    <circle cx="265" cy="170" r="16" fill="#fffdf7"/>
+    <circle cx="265" cy="170" r="8" fill="#dd7c43"/>
+    <rect x="300" y="142" width="56" height="56" rx="8" fill="#ece8db"/>
+    <path d="M320 158 v26 l20 -13 Z" fill="#dd7c43"/>
+
+    <rect x="174" y="205" width="56" height="56" rx="8" fill="#dd7c43" opacity="0.85"/>
+    <rect x="186" y="222" width="32" height="26" rx="4" fill="#fffdf7"/>
+    <path d="M186 222 l16 -10 l16 10" fill="none" stroke="#fffdf7" stroke-width="4"/>
+    <rect x="237" y="205" width="56" height="56" rx="8" fill="#ece8db"/>
+    <circle cx="265" cy="233" r="14" fill="#386377"/>
+    <rect x="300" y="205" width="56" height="56" rx="8" fill="#ece8db"/>
+    <path d="M304 255 l18 -22 l14 14 l8 -6 l10 14 Z" fill="#64665d"/>
+
+    <rect x="174" y="268" width="56" height="56" rx="8" fill="#ece8db"/>
+    <path d="M188 304 a14 14 0 0 1 28 0 Z" fill="#dd7c43"/>
+    <circle cx="202" cy="284" r="8" fill="#386377"/>
+    <rect x="237" y="268" width="56" height="56" rx="8" fill="#386377" opacity="0.85"/>
+    <path d="M257 284 v26 l20 -13 Z" fill="#fffdf7"/>
+    <rect x="300" y="268" width="56" height="56" rx="8" fill="#ece8db"/>
+    <circle cx="328" cy="296" r="15" fill="#dd7c43"/>
+
+    <rect x="174" y="331" width="56" height="56" rx="8" fill="#ece8db"/>
+    <rect x="237" y="331" width="56" height="56" rx="8" fill="#ece8db"/>
+    <circle cx="265" cy="359" r="10" fill="#cecec0"/>
+    <rect x="300" y="331" width="56" height="56" rx="8" fill="#ece8db"/>
+  </g>
+  <rect x="180" y="410" width="170" height="16" rx="8" fill="#cecec0"/>
+  <rect x="180" y="440" width="120" height="16" rx="8" fill="#ece8db"/>
+  <circle cx="265" cy="486" r="14" fill="#386377"/>
+
+  <!-- flying cards -->
+  <path d="M400 250 C 500 160, 620 160, 700 230" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 16"/>
+  <path d="M400 380 C 500 420, 600 430, 680 400" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 16"/>
+  <g transform="rotate(-10 530 200)">
+    <rect x="480" y="150" width="100" height="90" rx="10" fill="#fffdf7" stroke="#cecec0" stroke-width="4"/>
+    <rect x="492" y="162" width="76" height="50" rx="6" fill="#ece8db"/>
+    <circle cx="510" cy="178" r="7" fill="#dd7c43"/>
+    <path d="M494 210 l22 -22 l14 14 l10 -8 l26 16 Z" fill="#386377"/>
+    <rect x="492" y="222" width="50" height="8" rx="4" fill="#cecec0"/>
+  </g>
+  <g transform="rotate(8 560 420)">
+    <rect x="510" y="380" width="100" height="80" rx="10" fill="#272923"/>
+    <rect x="518" y="388" width="84" height="64" rx="6" fill="#386377"/>
+    <path d="M550 404 v32 l26 -16 Z" fill="#fffdf7"/>
+  </g>
+
+  <!-- folders -->
+  <g>
+    <!-- folder back sheets -->
+    <rect x="740" y="215" width="120" height="110" rx="8" fill="#fffdf7" stroke="#cecec0" stroke-width="3" transform="rotate(-6 800 270)"/>
+    <rect x="760" y="230" width="80" height="40" rx="5" fill="#ece8db" transform="rotate(-6 800 270)"/>
+    <path d="M710 250 h70 l18 22 h112 a14 14 0 0 1 14 14 v190 a14 14 0 0 1 -14 14 h-200 a14 14 0 0 1 -14 -14 v-212 a14 14 0 0 1 14 -14 Z" fill="#386377"/>
+    <rect x="696" y="300" width="228" height="190" rx="14" fill="#386377"/>
+    <rect x="696" y="300" width="228" height="190" rx="14" fill="#fffdf7" opacity="0.12"/>
+    <rect x="740" y="360" width="140" height="14" rx="7" fill="#fffdf7" opacity="0.7"/>
+    <rect x="740" y="390" width="96" height="14" rx="7" fill="#fffdf7" opacity="0.45"/>
+  </g>
+  <g>
+    <rect x="975" y="185" width="110" height="100" rx="8" fill="#fffdf7" stroke="#cecec0" stroke-width="3" transform="rotate(5 1030 235)"/>
+    <path d="M1010 205 v40 l30 -20 Z" fill="#dd7c43" transform="rotate(5 1030 235)"/>
+    <path d="M950 230 h60 l16 20 h104 a14 14 0 0 1 14 14 v196 a14 14 0 0 1 -14 14 h-180 a14 14 0 0 1 -14 -14 v-216 a14 14 0 0 1 14 -14 Z" fill="#dd7c43"/>
+    <rect x="936" y="282" width="208" height="192" rx="14" fill="#dd7c43"/>
+    <rect x="936" y="282" width="208" height="192" rx="14" fill="#fffdf7" opacity="0.15"/>
+    <rect x="976" y="344" width="128" height="14" rx="7" fill="#fffdf7" opacity="0.75"/>
+    <rect x="976" y="374" width="84" height="14" rx="7" fill="#fffdf7" opacity="0.5"/>
+  </g>
+  <!-- small grey folder in front -->
+  <g>
+    <path d="M820 430 h50 l12 16 h90 a12 12 0 0 1 12 12 v86 a12 12 0 0 1 -12 12 h-152 a12 12 0 0 1 -12 -12 v-102 a12 12 0 0 1 12 -12 Z" fill="#64665d"/>
+    <rect x="808" y="466" width="176" height="90" rx="12" fill="#64665d"/>
+    <rect x="836" y="500" width="100" height="12" rx="6" fill="#fffdf7" opacity="0.6"/>
+  </g>
+
+  <!-- check badge -->
+  <circle cx="1080" cy="520" r="52" fill="#386377"/>
+  <path d="M1056 520 l16 16 l32 -34" fill="none" stroke="#fffdf7" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

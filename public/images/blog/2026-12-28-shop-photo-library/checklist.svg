@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" role="img" aria-label="素材フォルダに入れる前のチェックリスト：お客様の顔や持ち物が写っていない、伝票や予約表など個人情報が見えない、スタッフ本人の了承がある、今もあるメニューや価格か、暗すぎたりぼけていない、縦と横どちらで使えるか" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="720" height="900" rx="32" fill="#f7f4ec"/>
+  <text x="360" y="76" text-anchor="middle" font-size="40" font-weight="800" fill="#272923">箱に入れる前のチェック</text>
+
+  <rect x="40" y="112" width="640" height="370" rx="26" fill="#fffdf7" stroke="#dd7c43" stroke-width="4"/>
+  <text x="80" y="170" font-size="36" font-weight="800" fill="#dd7c43">写り込み・許可</text>
+  <rect x="80" y="200" width="40" height="40" rx="8" fill="#fffdf7" stroke="#dd7c43" stroke-width="4"/>
+  <path d="M88 220 l9 9 l17 -19" fill="none" stroke="#dd7c43" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="140" y="231" font-size="30" fill="#272923">お客様の顔・持ち物がない</text>
+  <line x1="80" y1="268" x2="640" y2="268" stroke="#cecec0" stroke-width="2"/>
+  <rect x="80" y="292" width="40" height="40" rx="8" fill="#fffdf7" stroke="#dd7c43" stroke-width="4"/>
+  <path d="M88 312 l9 9 l17 -19" fill="none" stroke="#dd7c43" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="140" y="323" font-size="30" fill="#272923">伝票など個人情報が見えない</text>
+  <line x1="80" y1="360" x2="640" y2="360" stroke="#cecec0" stroke-width="2"/>
+  <rect x="80" y="384" width="40" height="40" rx="8" fill="#fffdf7" stroke="#dd7c43" stroke-width="4"/>
+  <path d="M88 404 l9 9 l17 -19" fill="none" stroke="#dd7c43" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="140" y="415" font-size="30" fill="#272923">スタッフ本人の了承がある</text>
+
+  <rect x="40" y="506" width="640" height="354" rx="26" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+  <text x="80" y="564" font-size="36" font-weight="800" fill="#386377">使いやすさ</text>
+  <rect x="80" y="594" width="40" height="40" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+  <path d="M88 614 l9 9 l17 -19" fill="none" stroke="#386377" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="140" y="625" font-size="30" fill="#272923">今もあるメニュー・価格か</text>
+  <line x1="80" y1="662" x2="640" y2="662" stroke="#cecec0" stroke-width="2"/>
+  <rect x="80" y="686" width="40" height="40" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+  <path d="M88 706 l9 9 l17 -19" fill="none" stroke="#386377" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="140" y="717" font-size="30" fill="#272923">暗すぎず、ぼけていない</text>
+  <line x1="80" y1="754" x2="640" y2="754" stroke="#cecec0" stroke-width="2"/>
+  <rect x="80" y="778" width="40" height="40" rx="8" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+  <path d="M88 798 l9 9 l17 -19" fill="none" stroke="#386377" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="140" y="809" font-size="30" fill="#272923">縦・横どちらで使えるか</text>
+</svg>

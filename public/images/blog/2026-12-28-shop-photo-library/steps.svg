@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 860" role="img" aria-label="整理の4ステップ：1 集める（店主とスタッフのスマホから確認待ちへ）、2 選ぶ（使える写真だけ残す）、3 名前を付ける（日付_場所_中身）、4 確認して移す（チェック後に1〜5の箱へ）" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="720" height="860" rx="32" fill="#f7f4ec"/>
+  <text x="360" y="76" text-anchor="middle" font-size="40" font-weight="800" fill="#272923">整理の4ステップ</text>
+
+  <rect x="40" y="116" width="640" height="124" rx="24" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+  <circle cx="106" cy="178" r="36" fill="#386377"/>
+  <text x="106" y="192" text-anchor="middle" font-size="40" font-weight="800" fill="#fffdf7">1</text>
+  <text x="170" y="170" font-size="35" font-weight="800" fill="#272923">集める</text>
+  <text x="170" y="216" font-size="29" fill="#64665d">スマホから確認待ちへ</text>
+  <path d="M360 246 v18 m-12 -10 l12 12 l12 -12" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="40" y="274" width="640" height="124" rx="24" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+  <circle cx="106" cy="336" r="36" fill="#386377"/>
+  <text x="106" y="350" text-anchor="middle" font-size="40" font-weight="800" fill="#fffdf7">2</text>
+  <text x="170" y="328" font-size="35" font-weight="800" fill="#272923">選ぶ</text>
+  <text x="170" y="374" font-size="29" fill="#64665d">使える写真だけ残す</text>
+  <path d="M360 404 v18 m-12 -10 l12 12 l12 -12" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="40" y="432" width="640" height="124" rx="24" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+  <circle cx="106" cy="494" r="36" fill="#386377"/>
+  <text x="106" y="508" text-anchor="middle" font-size="40" font-weight="800" fill="#fffdf7">3</text>
+  <text x="170" y="486" font-size="35" font-weight="800" fill="#272923">名前を付ける</text>
+  <text x="170" y="532" font-size="29" fill="#64665d">日付_場所_中身</text>
+  <path d="M360 562 v18 m-12 -10 l12 12 l12 -12" fill="none" stroke="#dd7c43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="40" y="590" width="640" height="124" rx="24" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+  <circle cx="106" cy="652" r="36" fill="#dd7c43"/>
+  <text x="106" y="666" text-anchor="middle" font-size="40" font-weight="800" fill="#fffdf7">4</text>
+  <text x="170" y="644" font-size="35" font-weight="800" fill="#272923">確認して移す</text>
+  <text x="170" y="690" font-size="29" fill="#64665d">チェック後に1〜5の箱へ</text>
+
+  <rect x="40" y="740" width="640" height="84" rx="22" fill="#dd7c43" fill-opacity="0.14"/>
+  <text x="360" y="794" text-anchor="middle" font-size="31" font-weight="700" fill="#272923">目標は「よく使う30枚」</text>
+</svg>

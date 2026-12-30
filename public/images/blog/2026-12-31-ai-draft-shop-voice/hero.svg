@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="AIの下書きの紙にペンで手を入れ、お店らしい仕上がりのカードに変わっていく様子">
+  <rect width="1200" height="630" fill="#f7f4ec"/>
+  <circle cx="1080" cy="100" r="180" fill="#ece8db"/>
+  <circle cx="110" cy="560" r="160" fill="#ece8db"/>
+  <path d="M0 480 C 260 430, 430 530, 700 480 S 1050 440, 1200 490 L1200 630 L0 630 Z" fill="#386377" opacity="0.08"/>
+  <!-- draft paper -->
+  <g transform="rotate(-5 330 320)">
+    <rect x="170" y="120" width="320" height="400" rx="24" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+    <circle cx="222" cy="172" r="26" fill="#386377"/>
+    <path d="M222 156 l5 11 l11 5 l-11 5 l-5 11 l-5 -11 l-11 -5 l11 -5 z" fill="#fffdf7"/>
+    <rect x="262" y="162" width="150" height="20" rx="10" fill="#386377" opacity="0.25"/>
+    <rect x="206" y="232" width="250" height="14" rx="7" fill="#cecec0"/>
+    <rect x="206" y="268" width="230" height="14" rx="7" fill="#cecec0"/>
+    <rect x="206" y="304" width="244" height="14" rx="7" fill="#cecec0"/>
+    <rect x="206" y="340" width="210" height="14" rx="7" fill="#cecec0"/>
+    <rect x="206" y="376" width="240" height="14" rx="7" fill="#cecec0"/>
+    <rect x="206" y="412" width="170" height="14" rx="7" fill="#cecec0"/>
+    <!-- strike-throughs -->
+    <path d="M200 275 H 442" stroke="#dd7c43" stroke-width="6" stroke-linecap="round"/>
+    <path d="M200 347 H 422" stroke="#dd7c43" stroke-width="6" stroke-linecap="round"/>
+    <!-- circled -->
+    <ellipse cx="330" cy="383" rx="136" ry="24" fill="none" stroke="#386377" stroke-width="4"/>
+  </g>
+  <!-- pen -->
+  <g transform="rotate(35 520 260)">
+    <rect x="500" y="130" width="40" height="200" rx="10" fill="#386377"/>
+    <rect x="500" y="130" width="40" height="34" rx="10" fill="#272923"/>
+    <path d="M500 330 L540 330 L520 372 Z" fill="#ece8db" stroke="#272923" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M514 358 L526 358 L520 372 Z" fill="#272923"/>
+  </g>
+  <!-- arrow -->
+  <path d="M600 390 C 650 340, 700 340, 742 370" fill="none" stroke="#386377" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 16"/>
+  <path d="M728 350 L 750 374 L 720 382" fill="none" stroke="#386377" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- finished card -->
+  <rect x="780" y="170" width="320" height="330" rx="28" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+  <!-- shop roof icon -->
+  <path d="M830 236 L 870 206 L 910 236 Z" fill="#dd7c43"/>
+  <rect x="838" y="236" width="64" height="40" rx="4" fill="#dd7c43" opacity="0.35"/>
+  <rect x="862" y="250" width="16" height="26" rx="3" fill="#dd7c43"/>
+  <rect x="930" y="222" width="130" height="18" rx="9" fill="#386377" opacity="0.3"/>
+  <rect x="930" y="252" width="90" height="14" rx="7" fill="#cecec0"/>
+  <rect x="816" y="310" width="248" height="14" rx="7" fill="#cecec0"/>
+  <rect x="816" y="344" width="214" height="14" rx="7" fill="#cecec0"/>
+  <rect x="816" y="378" width="232" height="14" rx="7" fill="#cecec0"/>
+  <!-- check badge -->
+  <circle cx="1060" cy="460" r="38" fill="#dd7c43"/>
+  <path d="M1042 460 l12 12 l24 -24" fill="none" stroke="#fffdf7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- speech bubble = own voice -->
+  <path d="M860 420 h110 a22 22 0 0 1 22 22 v20 a22 22 0 0 1 -22 22 h-74 l-20 18 v-18 h-16 a22 22 0 0 1 -22 -22 v-20 a22 22 0 0 1 22 -22 z" fill="#ece8db"/>
+  <circle cx="886" cy="452" r="7" fill="#386377"/><circle cx="912" cy="452" r="7" fill="#386377"/><circle cx="938" cy="452" r="7" fill="#386377"/>
+</svg>

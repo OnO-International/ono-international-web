@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 880" role="img" aria-label="よくある下書きと手直し後の比較。よくある下書き：寒い季節にぴったり！至福のひとときをお届けする、こだわりの極上ホットチョコレートが登場しました！（大げさで、どの店にも言える）。手直し後：冬のホットチョコレートを始めました。チョコをその場で溶かすので、注文から5分ほどお待ちください。（手順と待ち時間が伝わる）" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="720" height="880" rx="32" fill="#f7f4ec"/>
+<text x="360" y="76" text-anchor="middle" font-size="40" font-weight="800" fill="#272923">手直し前と後のちがい</text>
+<rect x="40" y="110" width="640" height="340" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<rect x="72" y="134" width="250" height="52" rx="26" fill="#ece8db"/>
+<text x="197" y="171" text-anchor="middle" font-size="30" font-weight="800" fill="#64665d">よくある下書き</text>
+<g font-size="29" fill="#272923">
+<text x="80" y="236">寒い季節にぴったり！至福の</text>
+<text x="80" y="281">ひとときをお届けする、こだわりの</text>
+<text x="80" y="326">極上ホットチョコレートが</text>
+<text x="80" y="371">登場しました！</text>
+</g>
+<path d="M80 394 H 640" stroke="#cecec0" stroke-width="2"/>
+<text x="80" y="432" font-size="29" font-weight="700" fill="#dd7c43">× 大げさで、どの店にも言える</text>
+<path d="M360 462 v24 m-16 -14 l16 16 l16 -16" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="500" width="640" height="340" rx="26" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+<rect x="72" y="524" width="200" height="52" rx="26" fill="#386377"/>
+<text x="172" y="561" text-anchor="middle" font-size="30" font-weight="800" fill="#fffdf7">手直し後</text>
+<g font-size="29" fill="#272923">
+<text x="80" y="626">冬のホットチョコレートを</text>
+<text x="80" y="671">始めました。チョコをその場で</text>
+<text x="80" y="716">溶かすので、注文から5分ほど</text>
+<text x="80" y="761">お待ちください。</text>
+</g>
+<path d="M80 784 H 640" stroke="#cecec0" stroke-width="2"/>
+<text x="80" y="822" font-size="29" font-weight="700" fill="#386377">○ 手順と待ち時間が伝わる</text>
+</svg>

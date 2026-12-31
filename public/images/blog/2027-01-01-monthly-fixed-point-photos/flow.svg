@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1000" role="img" aria-label="ためた写真の使い道の流れ：毎月1日に3か所を撮る、月初の投稿に使う、季節ごとにGoogleマップやホームページの写真を入れ替える、年末に12か月を並べて振り返り投稿や動画にする" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="720" height="1000" rx="32" fill="#f7f4ec"/>
+<text x="360" y="78" text-anchor="middle" font-size="40" font-weight="800" fill="#272923">ためた写真の使い道</text>
+<rect x="40" y="118" width="640" height="150" rx="26" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+<rect x="72" y="144" width="170" height="46" rx="23" fill="#386377"/><text x="92" y="178" font-size="30" font-weight="800" fill="#fffdf7">毎月1日</text>
+<text x="80" y="240" font-size="31" font-weight="700" fill="#272923">3か所を同じ角度で撮る</text>
+<path d="M360 278 v26 m-16 -14 l16 16 l16 -16" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="314" width="640" height="150" rx="26" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+<rect x="72" y="340" width="100" height="46" rx="23" fill="#386377"/><text x="92" y="374" font-size="30" font-weight="800" fill="#fffdf7">毎月</text>
+<text x="80" y="436" font-size="31" font-weight="700" fill="#272923">月初の投稿に使う</text>
+<path d="M360 474 v26 m-16 -14 l16 16 l16 -16" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="510" width="640" height="150" rx="26" fill="#fffdf7" stroke="#386377" stroke-width="4"/>
+<rect x="72" y="536" width="160" height="46" rx="23" fill="#386377"/><text x="92" y="570" font-size="30" font-weight="800" fill="#fffdf7">季節ごと</text>
+<text x="80" y="632" font-size="31" font-weight="700" fill="#272923">マップやHPの写真を入れ替え</text>
+<path d="M360 670 v26 m-16 -14 l16 16 l16 -16" fill="none" stroke="#dd7c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="706" width="640" height="150" rx="26" fill="#fffdf7" stroke="#dd7c43" stroke-width="4"/>
+<rect x="72" y="732" width="100" height="46" rx="23" fill="#dd7c43"/><text x="92" y="766" font-size="30" font-weight="800" fill="#fffdf7">年末</text>
+<text x="80" y="828" font-size="31" font-weight="700" fill="#272923">12か月を並べて振り返り</text>
+<rect x="40" y="900" width="640" height="76" rx="22" fill="#ece8db"/>
+<text x="360" y="950" text-anchor="middle" font-size="30" font-weight="700" fill="#272923">撮るほど、使い道が増えていく</text>
+</svg>

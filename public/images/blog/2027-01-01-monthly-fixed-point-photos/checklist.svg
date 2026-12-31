@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 880" role="img" aria-label="定点撮影のチェックリスト：通行人やお客様の顔がない、車のナンバーや隣のお店の掲示が目立たない、立ち位置と時間がお手本どおり、縦か横かが決めたとおり、ピントが合い暗すぎない、終わったメニューや価格が写っていない" font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="720" height="880" rx="32" fill="#f7f4ec"/>
+<text x="360" y="78" text-anchor="middle" font-size="40" font-weight="800" fill="#272923">毎月の撮影チェック</text>
+<rect x="40" y="112" width="640" height="616" rx="26" fill="#fffdf7" stroke="#cecec0" stroke-width="3"/>
+<rect x="74" y="154" width="40" height="40" rx="8" fill="#f7f4ec" stroke="#386377" stroke-width="4"/><path d="M83 174 l8 8 l16 -18" fill="none" stroke="#dd7c43" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="136" y="185" font-size="29" fill="#272923">通行人・お客様の顔がない</text>
+<line x1="74" y1="224" x2="646" y2="224" stroke="#ece8db" stroke-width="3"/>
+<rect x="74" y="250" width="40" height="40" rx="8" fill="#f7f4ec" stroke="#386377" stroke-width="4"/><path d="M83 270 l8 8 l16 -18" fill="none" stroke="#dd7c43" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="136" y="281" font-size="29" fill="#272923">ナンバーや隣の掲示が目立たない</text>
+<line x1="74" y1="320" x2="646" y2="320" stroke="#ece8db" stroke-width="3"/>
+<rect x="74" y="346" width="40" height="40" rx="8" fill="#f7f4ec" stroke="#386377" stroke-width="4"/><path d="M83 366 l8 8 l16 -18" fill="none" stroke="#dd7c43" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="136" y="377" font-size="29" fill="#272923">立ち位置と時間がお手本どおり</text>
+<line x1="74" y1="416" x2="646" y2="416" stroke="#ece8db" stroke-width="3"/>
+<rect x="74" y="442" width="40" height="40" rx="8" fill="#f7f4ec" stroke="#386377" stroke-width="4"/><path d="M83 462 l8 8 l16 -18" fill="none" stroke="#dd7c43" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="136" y="473" font-size="29" fill="#272923">縦か横かが決めたとおり</text>
+<line x1="74" y1="512" x2="646" y2="512" stroke="#ece8db" stroke-width="3"/>
+<rect x="74" y="538" width="40" height="40" rx="8" fill="#f7f4ec" stroke="#386377" stroke-width="4"/><path d="M83 558 l8 8 l16 -18" fill="none" stroke="#dd7c43" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="136" y="569" font-size="29" fill="#272923">ピントが合い、暗すぎない</text>
+<line x1="74" y1="608" x2="646" y2="608" stroke="#ece8db" stroke-width="3"/>
+<rect x="74" y="634" width="40" height="40" rx="8" fill="#f7f4ec" stroke="#386377" stroke-width="4"/><path d="M83 654 l8 8 l16 -18" fill="none" stroke="#dd7c43" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="136" y="665" font-size="29" fill="#272923">終わったメニューや価格がない</text>
+<rect x="40" y="752" width="640" height="96" rx="22" fill="#386377"/>
+<text x="360" y="812" text-anchor="middle" font-size="31" font-weight="700" fill="#fffdf7">撮るたびに、ここだけ確認</text>
+</svg>

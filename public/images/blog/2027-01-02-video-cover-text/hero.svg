@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="縦長の動画の表紙が3枚並び、1枚を選んで文字の帯を付けている様子のイラスト">
+<rect width="1200" height="630" fill="#f7f4ec"/>
+<circle cx="1080" cy="100" r="190" fill="#ece8db"/><circle cx="110" cy="560" r="150" fill="#ece8db"/>
+<path d="M0 480 C 250 430, 420 530, 700 480 S 1050 440, 1200 490 L1200 630 L0 630 Z" fill="#386377" opacity="0.08"/>
+<g>
+<rect x="150" y="150" width="200" height="356" rx="22" fill="#fffdf7" stroke="#cecec0" stroke-width="4"/>
+<rect x="170" y="200" width="160" height="110" rx="14" fill="#ece8db"/><rect x="186" y="340" width="128" height="12" rx="6" fill="#cecec0"/><rect x="186" y="364" width="96" height="12" rx="6" fill="#cecec0"/>
+<path d="M236 236 l32 19 l-32 19 z" fill="#cecec0"/>
+<rect x="850" y="150" width="200" height="356" rx="22" fill="#fffdf7" stroke="#cecec0" stroke-width="4"/>
+<rect x="870" y="230" width="160" height="160" rx="80" fill="#ece8db"/><rect x="886" y="420" width="128" height="12" rx="6" fill="#cecec0"/>
+<path d="M936 292 l32 19 l-32 19 z" fill="#cecec0"/>
+</g>
+<rect x="455" y="80" width="290" height="500" rx="30" fill="#fffdf7" stroke="#386377" stroke-width="8"/>
+<circle cx="600" cy="260" r="104" fill="#cecec0"/><circle cx="600" cy="260" r="72" fill="#fffdf7"/><circle cx="600" cy="260" r="44" fill="#dd7c43" opacity="0.85"/>
+<rect x="485" y="400" width="230" height="64" rx="12" fill="#386377"/><rect x="515" y="424" width="170" height="16" rx="8" fill="#fffdf7"/>
+<circle cx="600" cy="520" r="26" fill="#dd7c43"/><path d="M592 506 l22 14 l-22 14 z" fill="#fffdf7"/>
+<circle cx="770" cy="96" r="40" fill="#dd7c43"/><path d="M754 96 l12 12 l22 -24" fill="none" stroke="#fffdf7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="420" cy="130" r="30" fill="#386377"/><path d="M420 112 l5 12 l12 5 l-12 5 l-5 12 l-5 -12 l-12 -5 l12 -5 z" fill="#fffdf7"/>
+<path d="M375 330 h40 M785 330 h40" stroke="#386377" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 14"/>
+</svg>
